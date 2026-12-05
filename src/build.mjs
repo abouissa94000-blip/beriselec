@@ -4,7 +4,7 @@ import { mkdirSync, rmSync, writeFileSync, readFileSync, cpSync, existsSync, rea
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { layout, site } from './lib.mjs';
+import { layout, site, LEGRAND_PDF } from './lib.mjs';
 import { logoMark } from './icons.mjs';
 import { pagesFr } from './pages-fr.mjs';
 import { pagesEn } from './pages-en.mjs';
@@ -49,7 +49,7 @@ for (const p of pages) {
   // Numéro de téléphone insécable dans le texte visible (jamais coupé sur deux lignes)
   const html = layout(p, assets).replace(/<body>[\s\S]*<\/body>/, (m) => m.split(site.phone).join(site.phone.replace(/ /g, '&nbsp;'))
     // Typographie française : espace insécable avant ? ! : ; (dans le texte uniquement)
-    .replace(/>([^<]+)</g, (t, txt) => '>' + txt.replace(/ ([?!:;])(?=\s|$)/g, '\u00a0$1') + '<'));
+    .replace(/>([^<]+)</g, (t, txt) => '>' + txt.replace(/ ([?!:;])(?=\s|$)/g, '\u00a0$1').replace(/NF C 15-100/g, '<span class="nw">NF C 15-100</span>') + '<'));
   writeFileSync(out, html);
 }
 
@@ -125,37 +125,29 @@ writeFileSync(join(dist, 'llms.txt'), `# Beris Elec
 - Devis : gratuit et détaillé
 - Spécialités : installation électrique neuve, rénovation électrique
 
-## Tarifs indicatifs en Île-de-France (${site.updatedLabel.fr}, TTC)
-- Rénovation électrique complète : 110 à 180 €/m²
-- Installation électrique neuve : 95 à 155 €/m²
-- Remplacement du tableau électrique : 900 à 2 000 €
-- Mise en sécurité / mise aux normes partielle : 1 500 à 5 000 €
-- Dépannage : déplacement 40 à 70 €, main-d'œuvre 60 à 95 €/h, majoration soir/week-end +50 à +100 %
 
 ## Pages principales
 - [Accueil](${site.url}/): ${fr('/').description}
 - [Installation électrique neuve](${site.url}/installation-electrique-neuf/): ${fr('/installation-electrique-neuf/').description}
 - [Rénovation électrique](${site.url}/renovation-electrique/): ${fr('/renovation-electrique/').description}
 - [Dépannage électrique](${site.url}/depannage-electricien-urgence/): ${fr('/depannage-electricien-urgence/').description}
-- [Tarifs électricien 2026](${site.url}/tarifs-electricien/): ${fr('/tarifs-electricien/').description}
 - [Zones d'intervention](${site.url}/zones-intervention/): ${fr('/zones-intervention/').description}
 - [Demander un devis](${site.url}/devis/)
 
 ## Guides
-- [Prix d'une rénovation électrique en 2026](${site.url}/guides/prix-renovation-electrique-2026/)
 - [Norme NF C 15-100 : l'essentiel](${site.url}/guides/norme-nf-c-15-100/)
 - [Disjoncteur qui saute : que faire ?](${site.url}/guides/disjoncteur-qui-saute/)
+- [Guide NF C 15-100 de Legrand (PDF)](${LEGRAND_PDF})
 
 ## English
 - [English-speaking electrician in Paris](${site.url}/en/)
-- [Electrician prices 2026](${site.url}/en/electrician-prices/)
 `);
 
 // ---------- favicon & manifest ----------
 writeFileSync(join(dist, 'favicon.svg'), logoMark.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ').replace(' aria-hidden="true" focusable="false"', ''));
 writeFileSync(join(dist, 'site.webmanifest'), JSON.stringify({
   name: 'Beris Elec — Électricien Créteil', short_name: 'Beris Elec', start_url: '/', display: 'browser',
-  background_color: '#f8f4ef', theme_color: '#0b57d0',
+  background_color: '#ffffff', theme_color: '#ffffff',
   icons: [{ src: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }],
 }, null, 2));
 

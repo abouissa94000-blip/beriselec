@@ -10,13 +10,14 @@
     "ratio": 0.666875
   },
   "hero.jpg": {
-    "w": 1200,
-    "h": 1500,
+    "w": 1920,
+    "h": 960,
     "widths": [
       480,
-      960
+      960,
+      1600
     ],
-    "ratio": 1.25
+    "ratio": 0.5
   },
   "installation-neuve.jpg": {
     "w": 1600,
@@ -48,44 +49,7 @@
     ],
     "ratio": 0.75
   },
-  "realisation-1.jpg": {
-    "w": 1200,
-    "h": 1500,
-    "widths": [
-      480,
-      960
-    ],
-    "ratio": 1.25
-  },
-  "realisation-2.jpg": {
-    "w": 1200,
-    "h": 1500,
-    "widths": [
-      480,
-      960
-    ],
-    "ratio": 1.25
-  },
-  "realisation-3.jpg": {
-    "w": 1200,
-    "h": 1500,
-    "widths": [
-      480,
-      960
-    ],
-    "ratio": 1.25
-  },
   "renovation.jpg": {
-    "w": 1600,
-    "h": 1067,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "ratio": 0.666875
-  },
-  "tableau.jpg": {
     "w": 1600,
     "h": 1067,
     "widths": [

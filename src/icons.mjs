@@ -39,7 +39,7 @@ export const sm = {
   chev: '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>',
 };
 
-export const logoMark = `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#533afd"/><path d="M27.2 8.5 14 27.2h9l-2.2 12.3L34.5 20.6h-9.3l2-12.1Z" fill="#fff"/></svg>`;
+export const logoMark = `<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#0071e3"/><path d="M27.2 8.5 14 27.2h9l-2.2 12.3L34.5 20.6h-9.3l2-12.1Z" fill="#fff"/></svg>`;
 
 // ------------------------------------------------------------------
 // Photos : vos propres photos vont dans src/assets/photos/ (mêmes noms).
@@ -63,5 +63,4 @@ export const photo = (file, alt, { eager = false, w = 1600, h = 1067, sizes = '(
 export const artNew = photo('installation-neuve.jpg', 'Installation électrique neuve réalisée par Beris Elec');
 export const artReno = photo('renovation.jpg', 'Rénovation électrique d\'un logement par Beris Elec');
 export const artUrgent = photo('depannage.jpg', 'Électricien Beris Elec en intervention de dépannage');
-export const artPrice = photo('tableau.jpg', 'Tableau électrique neuf installé par Beris Elec');
 export const artMap = photo('intervention.jpg', 'Beris Elec en intervention en Île-de-France');

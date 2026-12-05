@@ -1,14 +1,14 @@
 # Site internet Beris Elec — beriselec.fr
 
 Site statique ultra-rapide (aucun framework, aucune dépendance) pour Beris Elec, électricien à Créteil (94).
-Scores Lighthouse mesurés en local : **100 / 100 / 100 / 100** (performance, accessibilité, bonnes pratiques, SEO).
+Design minimal façon Apple : blanc, gris clair, un seul bleu (#0071e3).
 
 ## Structure
 
 ```
 src/
   lib.mjs          → coordonnées de l'entreprise (source unique), gabarit, composants, schema.org
-  pages-fr.mjs     → contenu des pages françaises (+ grille de tarifs partagée)
+  pages-fr.mjs     → contenu des pages françaises
   pages-en.mjs     → contenu des pages anglaises
   icons.mjs        → icônes et illustrations SVG
   build.mjs        → générateur : pages, sitemap.xml, robots.txt, llms.txt, favicon
@@ -37,7 +37,8 @@ cd dist && python3 -m http.server   # aperçu local sur http://localhost:8000
 
 ## SEO / GEO intégrés
 
-- Une page par service, par ville (6) et par question clé (3 guides), avec un contenu unique pour chaque ville.
+- Une page par service, par ville (6) et 2 guides (liés en pied de page), avec un contenu unique pour chaque ville.
+- Guide NF C 15-100 : le bouton « Télécharger le PDF » pointe directement vers le guide gratuit de Legrand (`LEGRAND_PDF` dans `src/lib.mjs`).
 - Données structurées JSON-LD sur chaque page : `Electrician` (LocalBusiness), `Service`, `BreadcrumbList`, `FAQPage`, `Article`.
 - Encadrés « En bref » : réponses courtes, chiffrées et datées, que les IA (ChatGPT, Perplexity, Google AI Overviews) peuvent citer.
 - `llms.txt` (résumé factuel pour les IA) ; `robots.txt` ouvert aux robots de recherche et d'IA.
@@ -59,13 +60,11 @@ Déposez vos photos (JPG, idéalement 1600 px de large ou plus) dans `src/assets
 
 | Fichier | Où elle apparaît | Sujet conseillé |
 |---|---|---|
-| `hero.jpg` (portrait 4:5) | Accueil, en grand | Vous au travail devant un tableau |
+| `hero.jpg` (paysage, 2:1) | Accueil, en grand sous le titre | Vous au travail devant un tableau |
 | `installation-neuve.jpg` | Page et carte « Installation neuve » | Chantier neuf, gaines, boîtiers |
 | `renovation.jpg` | Page et carte « Rénovation » | Logement en rénovation |
 | `depannage.jpg` | Page « Dépannage » | Intervention, appareil de mesure |
-| `tableau.jpg` | Page « Tarifs » | Tableau terminé et étiqueté |
 | `intervention.jpg` | Pages villes et zones | Votre véhicule ou vos outils |
 | `portrait.jpg` | Page « À propos » | Votre portrait en tenue |
-| `realisation-1/2/3.jpg` (portrait) | Accueil, galerie « Réalisations » | Vos plus beaux chantiers |
 
 Le script `scripts/optimize-photos.mjs` crée automatiquement les versions WebP légères en 3 tailles.

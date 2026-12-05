@@ -3,8 +3,8 @@
   "short_name": "Beris Elec",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f8f4ef",
-  "theme_color": "#0b57d0",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/apple-touch-icon.png",

@@ -19,6 +19,8 @@ export const site = {
   updatedLabel: { fr: 'décembre 2026', en: 'December 2026' },
 };
 
+export const LEGRAND_PDF = 'https://assets.legrand.com/general/ouidoo/pdf/legrand-guide-norme-nf-c-15-100.pdf';
+
 export const telHref = `tel:${site.phoneIntl}`;
 export const waHref = (lang) =>
   `${site.wa}?text=${encodeURIComponent(lang === 'en'
@@ -36,15 +38,13 @@ const stripTags = (s) => String(s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').
 const ui = {
   fr: {
     skip: 'Aller au contenu',
-    banner: `<span aria-hidden="true">⚡</span> Urgence électrique en Île-de-France ? Appelez le <a href="${telHref}">${site.phone}</a>`,
+    banner: `Urgence électrique ? <a href="${telHref}">${site.phone}</a>`,
     menu: 'Menu',
     nav: [
-      ['/installation-electrique-neuf/', 'Installation neuve'],
+      ['/installation-electrique-neuf/', 'Installation'],
       ['/renovation-electrique/', 'Rénovation'],
       ['/depannage-electricien-urgence/', 'Dépannage'],
-      ['/tarifs-electricien/', 'Tarifs'],
       ['/zones-intervention/', 'Zones'],
-      ['/guides/', 'Guides'],
       ['/a-propos/', 'À propos'],
     ],
     call: 'Appeler',
@@ -53,13 +53,12 @@ const ui = {
     langLabel: 'EN',
     langName: 'English version',
     home: 'Accueil',
-    footerAbout: `Électricien indépendant basé à Créteil (94). Installation électrique neuve, rénovation complète, mise aux normes NF C 15-100 et dépannage dans toute l'Île-de-France.`,
+    footerAbout: `Électricien indépendant à Créteil (94). Installation, rénovation et dépannage en Île-de-France.`,
     footerCols: [
       ['Services', [
         ['/installation-electrique-neuf/', 'Installation électrique neuve'],
         ['/renovation-electrique/', 'Rénovation électrique'],
         ['/depannage-electricien-urgence/', 'Dépannage électrique'],
-        ['/tarifs-electricien/', 'Tarifs électricien 2026'],
         ['/devis/', 'Demander un devis'],
       ]],
       ['Électricien près de chez vous', [
@@ -72,8 +71,8 @@ const ui = {
         ['/zones-intervention/', 'Toutes les zones'],
       ]],
       ['Guides', [
-        ['/guides/prix-renovation-electrique-2026/', 'Prix rénovation électrique 2026'],
         ['/guides/norme-nf-c-15-100/', 'Norme NF C 15-100 : l\'essentiel'],
+        [LEGRAND_PDF, 'Guide NF C 15-100 (PDF gratuit)'],
         ['/guides/disjoncteur-qui-saute/', 'Disjoncteur qui saute : que faire ?'],
         ['/a-propos/', 'À propos de Beris Elec'],
       ]],
@@ -87,13 +86,12 @@ const ui = {
   },
   en: {
     skip: 'Skip to content',
-    banner: `<span aria-hidden="true">⚡</span> Electrical emergency in the Paris region? Call <a href="${telHref}">${site.phone}</a>`,
+    banner: `Electrical emergency? <a href="${telHref}">${site.phone}</a>`,
     menu: 'Menu',
     nav: [
       ['/en/new-electrical-installation/', 'New installation'],
       ['/en/electrical-rewiring/', 'Rewiring'],
       ['/en/emergency-electrician/', 'Emergency'],
-      ['/en/electrician-prices/', 'Prices'],
     ],
     call: 'Call',
     quote: 'Free quote',
@@ -101,13 +99,12 @@ const ui = {
     langLabel: 'FR',
     langName: 'Version française',
     home: 'Home',
-    footerAbout: 'Independent, English-speaking electrician based in Créteil (94). New electrical installations, full rewiring, compliance upgrades and emergency repairs across Paris and Île-de-France.',
+    footerAbout: 'Independent, English-speaking electrician in Créteil (94). Installation, rewiring and repairs across Île-de-France.',
     footerCols: [
       ['Services', [
         ['/en/new-electrical-installation/', 'New electrical installation'],
         ['/en/electrical-rewiring/', 'Electrical rewiring'],
         ['/en/emergency-electrician/', 'Emergency electrician'],
-        ['/en/electrician-prices/', 'Electrician prices 2026'],
         ['/en/quote/', 'Get a free quote'],
       ]],
       ['Areas', [
@@ -175,24 +172,17 @@ export const answerBox = (label, text) =>
 
 export const ctaBand = (lang, opts = {}) => {
   const fr = lang !== 'en';
-  const title = opts.title || (fr ? 'Un projet électrique ? Parlons-en.' : 'Planning electrical work? Let\'s talk.');
+  const title = opts.title || (fr ? 'Un projet\u00a0? Parlons-en.' : 'A project? Let\'s talk.');
   const text = opts.text || (fr
-    ? 'Envoyez une photo de votre tableau ou de votre pièce sur WhatsApp, ou appelez directement. Je vous réponds personnellement et le devis est gratuit.'
-    : 'Send a photo of your fuse box or room on WhatsApp, or simply call. I answer personally, in English, and quotes are free.');
+    ? 'Par téléphone, WhatsApp ou en ligne. Le devis est gratuit.'
+    : 'By phone, WhatsApp or online. Quotes are free.');
   return `
-<section class="section-tight">
+<section class="section">
   <div class="container">
-    <div class="feature navy">
-      <div>
-        <span class="kicker">${fr ? 'Devis gratuit · Réponse rapide' : 'Free quote · Fast reply'}</span>
-        <h2>${title}</h2>
-        <p>${text}</p>
-        <div class="btn-row">${btnQuote(lang)}${btnCall(lang)}${btnWa(lang)}</div>
-      </div>
-      <div class="chat" aria-hidden="true">
-        <div class="bubble right"><div class="who"><i></i>${fr ? 'Vous' : 'You'}</div>${fr ? 'Bonjour, mon tableau date des années 80 et le disjoncteur saute souvent. Vous pouvez passer ?' : 'Hi, our flat in Paris still has an old fuse box and the breaker keeps tripping. Can you help?'}</div>
-        <div class="bubble"><div class="who"><i></i>Beris Elec</div>${fr ? 'Bonjour ! Envoyez-moi une photo du tableau, je regarde et je vous propose un créneau pour un diagnostic avec devis gratuit.' : 'Hello! Send me a photo of the panel and I\'ll suggest a time slot for an on-site check with a free quote.'}</div>
-      </div>
+    <div class="feature">
+      <h2>${title}</h2>
+      <p>${text}</p>
+      <div class="btn-row">${btnQuote(lang)}${btnCall(lang, 'btn-light')}${btnWa(lang)}</div>
     </div>
   </div>
 </section>`;
@@ -227,7 +217,6 @@ export const businessNode = (lang) => ({
     ? 'Independent electrician based in Créteil: new electrical installations, full rewiring, NF C 15-100 compliance and emergency repairs across Paris and Île-de-France.'
     : 'Électricien indépendant à Créteil : installation électrique neuve, rénovation électrique complète, mise aux normes NF C 15-100 et dépannage dans toute l\'Île-de-France.',
   telephone: site.phoneIntl,
-  priceRange: '€€',
   currenciesAccepted: 'EUR',
   knowsLanguage: ['fr', 'en'],
   address: {
@@ -392,7 +381,7 @@ export const layout = (page, assets) => {
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">${hreflang}
   <meta name="robots" content="${page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
-  <meta name="theme-color" content="#061b31">
+  <meta name="theme-color" content="#ffffff">
   <meta name="format-detection" content="telephone=no">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
