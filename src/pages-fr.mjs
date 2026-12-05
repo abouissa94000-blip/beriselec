@@ -24,7 +24,7 @@ const home = {
 home.body = `
 <section class="hero">
   <div class="container">
-    <span class="eyebrow">Électricien à Créteil · Île-de-France</span>
+    <span class="eyebrow">Électricien · Île-de-France</span>
     <h1>Électricien.<br>Installation électrique.</h1>
     <p class="lead">Installation neuve, rénovation, dépannage. Devis gratuit.</p>
     <div class="btn-row" style="justify-content:center">${btnQuote('fr')}${btnCall('fr', 'btn-light')}</div>
