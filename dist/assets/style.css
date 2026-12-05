@@ -88,10 +88,10 @@ p { margin: 0 0 1em; }
 /* ---------- En-tête ---------- */
 .header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .8); backdrop-filter: saturate(1.8) blur(20px); -webkit-backdrop-filter: saturate(1.8) blur(20px); border-bottom: 1px solid rgba(0, 0, 0, .08); }
 .header-inner { display: flex; align-items: center; gap: 20px; min-height: 56px; }
-.logo { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-weight: 600; font-size: 1.1rem; letter-spacing: -0.03em; flex-shrink: 0; }
+.logo { display: inline-flex; align-items: center; gap: 8px; color: #000; font-weight: 700; font-size: 1.4rem; letter-spacing: -0.055em; line-height: 1; flex-shrink: 0; }
 .logo:hover { text-decoration: none; }
 .logo svg { width: 26px; height: 26px; }
-.logo b { color: var(--blue); font-weight: 600; }
+.logo b { color: inherit; font-weight: 700; }
 .nav { margin-left: auto; }
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
 .nav a { display: block; padding: 8px 12px; color: var(--ink-2); font-size: .875rem; }
@@ -284,7 +284,7 @@ input[type="file"] { padding: 10px; }
 
 /* ---------- Pied de page ---------- */
 .footer { background: var(--gray); color: var(--muted); font-size: .8rem; padding-top: clamp(40px, 5vw, 56px); }
-.footer .logo { font-size: 1rem; }
+.footer .logo { font-size: 1.25rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 .footer h2 { font-size: .8rem; font-weight: 600; color: var(--ink); margin-bottom: 12px; letter-spacing: 0; }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
