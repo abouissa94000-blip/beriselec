@@ -381,7 +381,7 @@ export const layout = (page, assets) => {
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">${hreflang}
   <meta name="robots" content="${page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
-  <meta name="theme-color" content="#161617">
+  <meta name="theme-color" content="#ffffff">
   <meta name="format-detection" content="telephone=no">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
