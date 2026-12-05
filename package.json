@@ -1,0 +1,12 @@
+{
+  "name": "beriselec",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "photos": "node scripts/optimize-photos.mjs",
+    "build": "node scripts/optimize-photos.mjs && node src/build.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

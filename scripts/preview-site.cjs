@@ -16,6 +16,7 @@ for (const file of walk(out)) {
   };
   let s = fs.readFileSync(file, 'utf8');
   s = s.replace(/(href|src|action)="(\/(?!\/)[^"]*)"/g, (m, a, u) => `${a}="${fix(u)}"`);
+  s = s.replace(/srcset="([^"]+)"/g, (m, v) => `srcset="${v.split(', ').map((c) => { const [u, d] = c.split(' '); return (u.startsWith('/') ? fix(u) : u) + (d ? ' ' + d : ''); }).join(', ')}"`);
   s = s.replace(/url\("(\/assets\/[^"]+)"\)/g, (m, u) => `url("${fix(u)}")`);
   fs.writeFileSync(file, s);
 }

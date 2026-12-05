@@ -52,3 +52,20 @@ Rechercher `[à compléter]` dans `src/pages-fr.mjs` (page mentions légales) :
 - médiateur de la consommation (obligatoire pour les clients particuliers).
 
 Après création de la fiche **Google Business Profile**, ajouter son lien dans `sameAs` (`src/lib.mjs`).
+
+## Vos photos
+
+Déposez vos photos (JPG, idéalement 1600 px de large ou plus) dans `src/assets/photos/` en gardant **exactement ces noms**, puis lancez `npm run build` :
+
+| Fichier | Où elle apparaît | Sujet conseillé |
+|---|---|---|
+| `hero.jpg` (portrait 4:5) | Accueil, en grand | Vous au travail devant un tableau |
+| `installation-neuve.jpg` | Page et carte « Installation neuve » | Chantier neuf, gaines, boîtiers |
+| `renovation.jpg` | Page et carte « Rénovation » | Logement en rénovation |
+| `depannage.jpg` | Page « Dépannage » | Intervention, appareil de mesure |
+| `tableau.jpg` | Page « Tarifs » | Tableau terminé et étiqueté |
+| `intervention.jpg` | Pages villes et zones | Votre véhicule ou vos outils |
+| `portrait.jpg` | Page « À propos » | Votre portrait en tenue |
+| `realisation-1/2/3.jpg` (portrait) | Accueil, galerie « Réalisations » | Vos plus beaux chantiers |
+
+Le script `scripts/optimize-photos.mjs` crée automatiquement les versions WebP légères en 3 tailles.

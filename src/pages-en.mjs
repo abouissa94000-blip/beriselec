@@ -1,4 +1,8 @@
-import { ico, sm, artNew, artReno, artUrgent, artPrice } from './icons.mjs';
+import { ico, sm, photo } from './icons.mjs';
+const artNew = photo('installation-neuve.jpg', 'New electrical installation by Beris Elec');
+const artReno = photo('renovation.jpg', 'Electrical rewiring by Beris Elec');
+const artUrgent = photo('depannage.jpg', 'Beris Elec electrician on an emergency call-out');
+const artPrice = photo('tableau.jpg', 'New consumer unit installed by Beris Elec');
 import {
   site, telHref, waHref, btnCall, btnWa, btnQuote, tile, card, steps, checks,
   priceTable, faqBlock, answerBox, ctaBand, zonesPills, serviceNode,
@@ -30,25 +34,37 @@ const home = {
   ],
 };
 home.body = `
-<section class="hero center">
+<section class="hero dark glow grid-bg">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>English-speaking electrician · Paris region</span>
+      <h1>A trusted electrician who speaks your language</h1>
+      <p class="lead">New installations, full rewiring and emergency repairs across Paris and Île-de-France. One dedicated professional, clear free quotes, and work compliant with the French standard NF C 15-100.</p>
+      <div class="btn-row">${btnQuote('en')}${btnCall('en', 'btn-dark')}${btnWa('en')}</div>
+      <div class="stats">
+        <div><strong>Free quote</strong><span>itemised, in English</span></div>
+        <div><strong>NF C 15-100</strong><span>French standard</span></div>
+        <div><strong>EN · FR</strong><span>bilingual service</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">${photo('hero.jpg', 'Beris Elec electrician working on a consumer unit', { eager: true, sizes: '(max-width: 900px) 100vw, 520px' })}</div>
+      <div class="float f1" aria-hidden="true">
+        <strong>Sample quote · 50 m² flat</strong>
+        <div class="row">Consumer unit + 30 mA RCDs<b>€1,400</b></div>
+        <div class="row">Wiring, sockets, lighting<b>€5,300</b></div>
+        <div class="row">Testing &amp; commissioning<b>€600</b></div>
+        <div class="row total">Total incl. VAT<b>€7,300</b></div>
+      </div>
+      <div class="float f2" aria-hidden="true"><span class="ok">Installation tested</span></div>
+    </div>
+  </div>
+</section>
+<section class="section">
   <div class="container">
-    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>English-speaking electrician · Paris region</span>
-    <h1>A trusted electrician who speaks your language</h1>
-    <p class="lead">New installations, full rewiring and emergency repairs across Paris and Île-de-France. One dedicated professional, clear free quotes and work compliant with French standard NF C 15-100.</p>
-    <div class="btn-row">${btnQuote('en')}${btnCall('en')}${btnWa('en')}</div>
-    <div class="hero-cards">
-      <a class="hero-card white" href="/en/new-electrical-installation/">
-        <h2>New electrical installation</h2>
-        <p>New build, extension or loft conversion: a complete installation, ready for the French Consuel inspection.</p>
-        <span class="btn btn-dark btn-sm">Learn more ${sm.chev}</span>
-        <div class="art">${artNew}</div>
-      </a>
-      <a class="hero-card blue" href="/en/electrical-rewiring/">
-        <h2>Full rewiring</h2>
-        <p>Old Parisian flat, fuse box, no earth? Your installation made safe and modern, room by room.</p>
-        <span class="btn btn-dark btn-sm">Learn more ${sm.chev}</span>
-        <div class="art">${artReno}</div>
-      </a>
+    <div class="svc">
+      <a class="svc-card" href="/en/new-electrical-installation/"><div class="media">${artNew}</div><div class="body"><h3>New electrical installation</h3><p>New build, extension or loft conversion: a complete installation, ready for the French Consuel inspection.</p><span class="more">Learn more ${sm.chev}</span></div></a>
+      <a class="svc-card" href="/en/electrical-rewiring/"><div class="media">${artReno}</div><div class="body"><h3>Full rewiring</h3><p>Old Parisian flat, fuse box, no earth? Your installation made safe and modern, room by room.</p><span class="more">Learn more ${sm.chev}</span></div></a>
     </div>
   </div>
 </section>
@@ -170,7 +186,7 @@ reno.body = `
   <h1>Electrical rewiring in Paris &amp; Île-de-France</h1>
   <p class="lead">Many Parisian flats still have old fuse boxes, fabric wiring or sockets without earth. I make your installation safe and modern, with explanations in English.</p>
   <div class="btn-row">${btnQuote('en')}${btnCall('en')}</div>
-</div><div class="art" style="background:var(--navy)">${artReno}</div></div></section>
+</div><div class="art">${artReno}</div></div></section>
 <section class="section-tight"><div class="container narrow prose">
   ${answerBox('In short', 'A full rewire in Île-de-France costs about <strong>€110–€180 per m²</strong> including VAT (around €5,500–€9,000 for 50 m²). It includes removal of old wiring, a <strong>new consumer unit</strong>, earthed sockets and <strong>NF C 15-100</strong> compliance.')}
   <h2>Warning signs</h2>

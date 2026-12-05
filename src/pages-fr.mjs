@@ -1,4 +1,4 @@
-import { ico, sm, artNew, artReno, artUrgent, artPrice, artMap } from './icons.mjs';
+import { ico, sm, photo, artNew, artReno, artUrgent, artPrice, artMap } from './icons.mjs';
 import {
   site, telHref, waHref, btnCall, btnWa, btnQuote, tile, card, steps, checks,
   priceTable, faqBlock, answerBox, ctaBand, zonesPills, serviceNode,
@@ -55,26 +55,29 @@ const home = {
   ],
 };
 home.body = `
-<section class="hero center">
-  <div class="container">
-    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Électricien à Créteil · Toute l'Île-de-France</span>
-    <h1>Votre électricien de confiance, de Créteil à Paris</h1>
-    <p class="lead">Installation électrique neuve, rénovation complète et dépannage. Un artisan passionné, un seul interlocuteur, un devis gratuit et clair, et des installations conformes à la norme NF C 15-100.</p>
-    <div class="btn-row">${btnQuote('fr')}${btnCall('fr')}${btnWa('fr')}</div>
-
-    <div class="hero-cards">
-      <a class="hero-card white" href="/installation-electrique-neuf/">
-        <h2>Installation électrique neuve</h2>
-        <p>Maison, appartement, extension ou aménagement de combles : une installation pensée pour vous, prête pour le Consuel.</p>
-        <span class="btn btn-dark btn-sm">Découvrir ${sm.chev}</span>
-        <div class="art">${artNew}</div>
-      </a>
-      <a class="hero-card blue" href="/renovation-electrique/">
-        <h2>Rénovation électrique complète</h2>
-        <p>Logement ancien, tableau à fusibles, pas de terre ? On remet tout à neuf et en sécurité, pièce par pièce.</p>
-        <span class="btn btn-dark btn-sm">Découvrir ${sm.chev}</span>
-        <div class="art">${artReno}</div>
-      </a>
+<section class="hero dark glow grid-bg">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Électricien à Créteil · Toute l'Île-de-France</span>
+      <h1>Votre électricien de confiance, de Créteil à Paris</h1>
+      <p class="lead">Installation électrique neuve, rénovation complète et dépannage. Un artisan qualifié, un seul interlocuteur, un devis gratuit et détaillé, et des installations conformes à la norme NF C 15-100.</p>
+      <div class="btn-row">${btnQuote('fr')}${btnCall('fr', 'btn-dark')}${btnWa('fr')}</div>
+      <div class="stats">
+        <div><strong>Devis gratuit</strong><span>détaillé poste par poste</span></div>
+        <div><strong>NF C 15-100</strong><span>norme en vigueur</span></div>
+        <div><strong>FR · EN</strong><span>service bilingue</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">${photo('hero.jpg', 'Électricien Beris Elec au travail sur un tableau électrique', { eager: true, sizes: '(max-width: 900px) 100vw, 520px' })}</div>
+      <div class="float f1" aria-hidden="true">
+        <strong>Exemple de devis · T2 50 m²</strong>
+        <div class="row">Tableau + différentiels 30 mA<b>1 400 €</b></div>
+        <div class="row">Câblage, prises, éclairage<b>5 300 €</b></div>
+        <div class="row">Contrôle et mise en service<b>600 €</b></div>
+        <div class="row total">Total TTC<b>7 300 €</b></div>
+      </div>
+      <div class="float f2" aria-hidden="true"><span class="ok">Installation contrôlée</span></div>
     </div>
   </div>
 </section>
@@ -82,6 +85,20 @@ home.body = `
 <section class="section-tight"><div class="container">${trustRow}</div></section>
 
 <section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Spécialités</span>
+      <h2>Installation neuve et rénovation, de A à Z</h2>
+      <p class="lead">Les deux cœurs de métier de Beris Elec : concevoir une installation sûre et durable, ou remettre à neuf l'électricité d'un logement ancien.</p>
+    </div>
+    <div class="svc">
+      <a class="svc-card" href="/installation-electrique-neuf/"><div class="media">${artNew}</div><div class="body"><h3>Installation électrique neuve</h3><p>Maison, appartement, extension ou combles : une installation pensée pour vous, prête pour le Consuel.</p><span class="more">Découvrir ${sm.chev}</span></div></a>
+      <a class="svc-card" href="/renovation-electrique/"><div class="media">${artReno}</div><div class="body"><h3>Rénovation électrique complète</h3><p>Tableau à fusibles, prises sans terre, fils en tissu : tout est remis à neuf et en sécurité, pièce par pièce.</p><span class="more">Découvrir ${sm.chev}</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
   <div class="container">
     <div class="section-head center">
       <span class="kicker">Services</span>
@@ -110,6 +127,21 @@ home.body = `
 </section>
 
 <section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Réalisations</span>
+      <h2>Un travail propre, visible et durable</h2>
+      <p class="lead">Quelques chantiers récents en Île-de-France.</p>
+    </div>
+    <div class="gallery">
+      <figure>${photo('realisation-1.jpg', 'Chantier réalisé par Beris Elec : tableau électrique', { sizes: '(max-width: 760px) 50vw, 33vw' })}<figcaption>Tableau électrique</figcaption></figure>
+      <figure>${photo('realisation-2.jpg', 'Chantier réalisé par Beris Elec : rénovation électrique', { sizes: '(max-width: 760px) 50vw, 33vw' })}<figcaption>Rénovation</figcaption></figure>
+      <figure>${photo('realisation-3.jpg', 'Chantier réalisé par Beris Elec : éclairage', { sizes: '(max-width: 760px) 50vw, 33vw' })}<figcaption>Éclairage</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
   <div class="container">
     <div class="section-head center">
       <span class="kicker">Comment ça marche</span>
@@ -263,7 +295,7 @@ reno.body = `
       <p class="lead">Votre logement a encore des fusibles, des prises sans terre ou un tableau qui disjoncte ? Je remets votre installation à neuf et en sécurité, en appartement comme en maison, à Créteil, Paris et dans toute la région.</p>
       <div class="btn-row">${btnQuote('fr')}${btnCall('fr')}</div>
     </div>
-    <div class="art" style="background:var(--navy)">${artReno}</div>
+    <div class="art">${artReno}</div>
   </div>
 </section>
 
@@ -811,6 +843,7 @@ about.body = `
     <span class="kicker">À propos</span>
     <h1>Un électricien passionné, à votre écoute</h1>
     <p class="lead">Beris Elec est une entreprise d'électricité indépendante créée à Créteil. Derrière le nom, il y a un artisan qui travaille seul et qui aime son métier.</p>
+    <div class="art" style="margin:32px 0">${photo('portrait.jpg', 'Le fondateur de Beris Elec, électricien à Créteil', { w: 1600, h: 1200 })}</div>
     <h2>Pourquoi travailler avec un indépendant ?</h2>
     ${checks([
       '<strong>Un seul interlocuteur</strong> : la personne qui vous conseille est celle qui réalise les travaux.',

@@ -1,4 +1,4 @@
-import { ico, sm, logoMark } from './icons.mjs';
+import { ico, sm, logoMark, photo } from './icons.mjs';
 
 // ------------------------------------------------------------------
 // Données de l'entreprise : UNE seule source de vérité (cohérence NAP
@@ -182,9 +182,9 @@ export const ctaBand = (lang, opts = {}) => {
   return `
 <section class="section-tight">
   <div class="container">
-    <div class="feature yellow">
+    <div class="feature navy">
       <div>
-        <span class="kicker" style="color:var(--ink)">${fr ? 'Devis gratuit · Réponse rapide' : 'Free quote · Fast reply'}</span>
+        <span class="kicker">${fr ? 'Devis gratuit · Réponse rapide' : 'Free quote · Fast reply'}</span>
         <h2>${title}</h2>
         <p>${text}</p>
         <div class="btn-row">${btnQuote(lang)}${btnCall(lang)}${btnWa(lang)}</div>
@@ -392,13 +392,13 @@ export const layout = (page, assets) => {
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">${hreflang}
   <meta name="robots" content="${page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
-  <meta name="theme-color" content="#f8f4ef">
+  <meta name="theme-color" content="#061b31">
   <meta name="format-detection" content="telephone=no">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v=${assets.cssHash}">
   <meta property="og:type" content="${page.type === 'article' ? 'article' : 'website'}">
   <meta property="og:site_name" content="${site.name}">

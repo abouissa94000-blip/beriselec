@@ -1,6 +1,6 @@
 // Générateur du site statique Beris Elec — Node 18+, sans dépendance.
 // Usage : node src/build.mjs   →   sortie dans dist/
-import { mkdirSync, rmSync, writeFileSync, readFileSync, cpSync, existsSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync, readFileSync, cpSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,6 +17,9 @@ rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 cpSync(join(src, 'assets'), join(dist, 'assets'), { recursive: true });
 if (existsSync(join(src, 'static'))) cpSync(join(src, 'static'), dist, { recursive: true });
+// Photos : seules les versions optimisées sont publiées (originaux = sources de travail)
+for (const f of readdirSync(join(dist, 'assets/photos'))) if (f !== 'opt') rmSync(join(dist, 'assets/photos', f), { force: true });
+rmSync(join(dist, 'assets/photos/opt/manifest.json'), { force: true });
 
 const hash = (f) => createHash('sha256').update(readFileSync(f)).digest('hex').slice(0, 10);
 const assets = { cssHash: hash(join(src, 'assets/style.css')), jsHash: hash(join(src, 'assets/app.js')) };
@@ -44,7 +47,9 @@ for (const p of pages) {
   const out = p.path.endsWith('.html') ? join(dist, p.path) : join(dist, p.path, 'index.html');
   mkdirSync(dirname(out), { recursive: true });
   // Numéro de téléphone insécable dans le texte visible (jamais coupé sur deux lignes)
-  const html = layout(p, assets).replace(/<body>[\s\S]*<\/body>/, (m) => m.split(site.phone).join(site.phone.replace(/ /g, '&nbsp;')));
+  const html = layout(p, assets).replace(/<body>[\s\S]*<\/body>/, (m) => m.split(site.phone).join(site.phone.replace(/ /g, '&nbsp;'))
+    // Typographie française : espace insécable avant ? ! : ; (dans le texte uniquement)
+    .replace(/>([^<]+)</g, (t, txt) => '>' + txt.replace(/ ([?!:;])(?=\s|$)/g, '\u00a0$1') + '<'));
   writeFileSync(out, html);
 }
 
