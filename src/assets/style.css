@@ -88,7 +88,8 @@ p { margin: 0 0 1em; }
 /* ---------- En-tête ---------- */
 .header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .8); backdrop-filter: saturate(1.8) blur(20px); -webkit-backdrop-filter: saturate(1.8) blur(20px); border-bottom: 1px solid rgba(0, 0, 0, .08); }
 .header-inner { display: flex; align-items: center; gap: 20px; min-height: 56px; }
-.logo { display: inline-flex; align-items: center; gap: 8px; color: #000; font-weight: 700; font-size: 1.4rem; letter-spacing: -0.055em; line-height: 1; flex-shrink: 0; }
+.logo { display: inline-flex; align-items: center; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.3rem; letter-spacing: -0.05em; line-height: 1; padding: 7px 12px 8px; border-radius: 10px; flex-shrink: 0; }
+.logo:hover { color: #fff; }
 .logo:hover { text-decoration: none; }
 .logo svg { width: 26px; height: 26px; }
 .logo b { color: inherit; font-weight: 700; }
