@@ -10,14 +10,14 @@
     "ratio": 0.666875
   },
   "hero.jpg": {
-    "w": 1920,
-    "h": 960,
+    "w": 2000,
+    "h": 1331,
     "widths": [
       480,
       960,
       1600
     ],
-    "ratio": 0.5
+    "ratio": 0.6655
   },
   "installation-neuve.jpg": {
     "w": 1600,
