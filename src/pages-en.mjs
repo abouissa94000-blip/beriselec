@@ -4,9 +4,9 @@ import {
   faqBlock, answerBox, ctaBand, serviceNode, LEGRAND_PDF,
 } from './lib.mjs';
 
-const artNew = photo('installation-neuve.jpg', 'New electrical installation by Beris Elec');
-const artReno = photo('renovation.jpg', 'Electrical rewiring by Beris Elec');
-const artUrgent = photo('depannage.jpg', 'Beris Elec electrician on an emergency call-out');
+const artNew = photo('installation-neuve.jpg', 'Electrical conduits for a new installation');
+const artReno = photo('renovation.jpg', 'Consumer unit during rewiring');
+const artUrgent = photo('depannage.jpg', 'Electrician wiring a socket during a repair');
 const crumbsHome = ['Home', '/en/'];
 
 // ---------------- HOME ----------------
@@ -28,7 +28,7 @@ home.body = `
     <p class="lead">New installations, rewiring, repairs. Free quote.</p>
     <div class="btn-row" style="justify-content:center">${btnQuote('en')}${btnCall('en', 'btn-light')}</div>
   </div>
-  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Beris Elec electrician at work on an electrical installation', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
+  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Electrician working on a consumer unit', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
 </section>
 
 <section class="section">

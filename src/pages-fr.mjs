@@ -29,7 +29,7 @@ home.body = `
     <p class="lead">Installation neuve, rénovation, dépannage. Devis gratuit.</p>
     <div class="btn-row" style="justify-content:center">${btnQuote('fr')}${btnCall('fr', 'btn-light')}</div>
   </div>
-  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Électricien Beris Elec au travail sur une installation électrique', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
+  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Électricien travaillant sur un tableau électrique', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
 </section>
 
 <section class="section">
@@ -479,7 +479,7 @@ about.body = `
     <h1>Un électricien passionné.</h1>
     <p class="lead">Beris Elec est une entreprise d'électricité indépendante créée à Créteil. Derrière le nom, un artisan qui travaille seul et qui aime son métier.</p>
   </div>
-  <div class="container"><div class="hero-photo" style="margin-top:48px">${photo('portrait.jpg', 'Le fondateur de Beris Elec, électricien à Créteil', { sizes: '(max-width: 1080px) 100vw, 1000px' })}</div></div>
+  <div class="container"><div class="hero-photo" style="margin-top:48px">${photo('portrait.jpg', 'Électricien posant un luminaire', { sizes: '(max-width: 1080px) 100vw, 1000px' })}</div></div>
 </section>
 <section class="section-tight">
   <div class="container">

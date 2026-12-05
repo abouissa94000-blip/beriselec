@@ -60,7 +60,7 @@ export const photo = (file, alt, { eager = false, w = 1600, h = 1067, sizes = '(
   return `<picture><source type="image/webp" srcset="${srcset}" sizes="${sizes}"><img src="/assets/photos/opt/${name}.jpg" alt="${alt}" width="${W}" height="${H}"${load} decoding="async"></picture>`;
 };
 
-export const artNew = photo('installation-neuve.jpg', 'Installation électrique neuve réalisée par Beris Elec');
-export const artReno = photo('renovation.jpg', 'Rénovation électrique d\'un logement par Beris Elec');
-export const artUrgent = photo('depannage.jpg', 'Électricien Beris Elec en intervention de dépannage');
-export const artMap = photo('intervention.jpg', 'Beris Elec en intervention en Île-de-France');
+export const artNew = photo('installation-neuve.jpg', 'Gaines électriques pour une installation neuve');
+export const artReno = photo('renovation.jpg', 'Tableau électrique en cours de rénovation');
+export const artUrgent = photo('depannage.jpg', 'Électricien branchant une prise lors d\'un dépannage');
+export const artMap = photo('intervention.jpg', 'Multimètre d\'électricien pour le diagnostic');
