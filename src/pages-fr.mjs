@@ -22,43 +22,51 @@ const home = {
   ],
 };
 home.body = `
-<section class="hero">
-  <div class="container">
-    <span class="eyebrow">Électricien · Île-de-France</span>
+<section class="p-hero">
+  ${photo('hero.jpg', 'Électricien travaillant sur un tableau électrique', { eager: true, sizes: '100vw' })}
+  <div class="container wrap">
+    <span class="label">Électricien · Île-de-France</span>
     <h1>Électricien.<br>Installation électrique.</h1>
-    <p class="lead">Installation neuve, rénovation, dépannage. Devis gratuit.</p>
-    <div class="btn-row" style="justify-content:center">${btnQuote('fr')}${btnCall('fr', 'btn-light')}</div>
+    <p class="lead">Installation neuve, rénovation et dépannage, réalisés dans les règles de l'art par un artisan dédié.</p>
+    <div class="btn-row">${btnQuote('fr', 'btn-white')}${btnCall('fr', 'btn-ghost')}</div>
+    <div class="p-strip">
+      <div><strong>Devis gratuit</strong><span>Détaillé, sans engagement</span></div>
+      <div><strong>NF C 15-100</strong><span>Norme en vigueur</span></div>
+      <div><strong>Urgences 7j/7</strong><span>En Île-de-France</span></div>
+      <div><strong>Français · English</strong><span>Service bilingue</span></div>
+    </div>
   </div>
-  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Électricien travaillant sur un tableau électrique', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
 </section>
 
 <section class="section">
-  <div class="container center"><div class="section-head">
-    <h2>Ce que je fais pour vous.</h2>
-    <p class="lead">Trois métiers, le même niveau d'exigence.</p>
+  <div class="container wrap">
+    <div class="p-head"><div><span class="label">Expertises</span><h2>Trois métiers. Un seul interlocuteur.</h2></div><p>Du premier rendez-vous à la mise en service, c'est le même artisan qui conseille, chiffre et réalise.</p></div>
+    <div class="p-cards">
+      <a class="p-card" href="/installation-electrique-neuf/">${artNew}<div class="b"><span class="n">01</span><h3>Installation neuve</h3><p>Maison, appartement, extension.</p></div></a>
+      <a class="p-card" href="/renovation-electrique/">${artReno}<div class="b"><span class="n">02</span><h3>Rénovation</h3><p>Tableau, câblage, mise aux normes.</p></div></a>
+      <a class="p-card" href="/depannage-electricien-urgence/">${artUrgent}<div class="b"><span class="n">03</span><h3>Dépannage</h3><p>Prix annoncé avant de venir.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container wrap">
+    <div class="p-head"><div><span class="label">Méthode</span><h2>Un travail précis, étape par étape.</h2></div><p>Une méthode claire pour un chantier sans surprise.</p></div>
+    <ol class="p-steps">
+      <li><strong>Échange</strong><span>Appel, WhatsApp ou formulaire, avec une photo.</span></li>
+      <li><strong>Visite</strong><span>Diagnostic sur place de votre installation.</span></li>
+      <li><strong>Devis</strong><span>Gratuit, détaillé poste par poste.</span></li>
+      <li><strong>Réalisation</strong><span>Chantier propre, installation testée.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-bottom:var(--section)">
+  <div class="container wrap"><div class="p-dark">
+    <div><span class="label">Norme électrique</span><h2>Le guide NF C 15-100, gratuit.</h2><p>Toutes les règles de la norme, pièce par pièce, dans le guide Legrand.</p>
+      <div class="btn-row" style="margin-top:28px"><a class="btn btn-white" href="${LEGRAND_PDF}" target="_blank" rel="noopener">${sm.doc}<span>Télécharger le PDF</span></a><a class="more" style="color:#2997ff" href="/guides/norme-nf-c-15-100/">Le résumé Beris Elec</a></div></div>
+    <div class="p-doc" aria-hidden="true"><span>PDF · Legrand</span><strong>Guide de la norme NF C 15-100</strong><span>Prises, tableau, salle de bain, éclairage…</span></div>
   </div></div>
-  <div class="container wide products">
-    <a class="product" href="/installation-electrique-neuf/"><div class="body"><h3>Installation neuve</h3><p>Maison, appartement, extension. Prête pour le Consuel.</p><span class="more">En savoir plus</span></div><div class="media">${artNew}</div></a>
-    <a class="product" href="/renovation-electrique/"><div class="body"><h3>Rénovation</h3><p>Tableau, prises, câblage : tout remis à neuf et en sécurité.</p><span class="more">En savoir plus</span></div><div class="media">${artReno}</div></a>
-    <a class="product" href="/depannage-electricien-urgence/"><div class="body"><h3>Dépannage</h3><p>Panne, disjoncteur qui saute. Prix annoncé avant de venir.</p><span class="more">En savoir plus</span></div><div class="media">${artUrgent}</div></a>
-  </div>
-</section>
-
-<section class="section gray">
-  <div class="container facts">
-    <div><strong>Devis gratuit</strong><span>Détaillé, sans engagement.</span></div>
-    <div><strong>NF C 15-100</strong><span>La norme en vigueur, respectée.</span></div>
-    <div><strong>Français · English</strong><span>Un service bilingue.</span></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container narrow center">
-    <span class="kicker">Norme électrique</span>
-    <h2>Le guide NF C 15-100, gratuit.</h2>
-    <p class="lead" style="margin-bottom:28px">Toutes les règles de la norme, pièce par pièce, dans le guide Legrand.</p>
-    <div class="btn-row">${legrandLink()}<a class="more" href="/guides/norme-nf-c-15-100/">Le résumé Beris Elec</a></div>
-  </div>
 </section>
 
 ${ctaBand('fr')}

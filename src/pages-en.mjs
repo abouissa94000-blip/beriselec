@@ -21,43 +21,51 @@ const home = {
   ],
 };
 home.body = `
-<section class="hero">
-  <div class="container">
-    <span class="eyebrow">English-speaking electrician · Paris region</span>
+<section class="p-hero">
+  ${photo('hero.jpg', 'Electrician working on a consumer unit', { eager: true, sizes: '100vw' })}
+  <div class="container wrap">
+    <span class="label">English-speaking electrician · Paris region</span>
     <h1>Electrician.<br>Electrical installation.</h1>
-    <p class="lead">New installations, rewiring, repairs. Free quote.</p>
-    <div class="btn-row" style="justify-content:center">${btnQuote('en')}${btnCall('en', 'btn-light')}</div>
+    <p class="lead">New installations, rewiring and repairs, done to the highest standard by a dedicated craftsman.</p>
+    <div class="btn-row">${btnQuote('en', 'btn-white')}${btnCall('en', 'btn-ghost')}</div>
+    <div class="p-strip">
+      <div><strong>Free quote</strong><span>Itemised, no obligation</span></div>
+      <div><strong>NF C 15-100</strong><span>French standard</span></div>
+      <div><strong>Emergencies 7/7</strong><span>Across Île-de-France</span></div>
+      <div><strong>English · Français</strong><span>Bilingual service</span></div>
+    </div>
   </div>
-  <div class="container wide"><div class="hero-photo">${photo('hero.jpg', 'Electrician working on a consumer unit', { eager: true, sizes: '(max-width: 1280px) 100vw, 1200px' })}</div></div>
 </section>
 
 <section class="section">
-  <div class="container center"><div class="section-head">
-    <h2>What I do for you.</h2>
-    <p class="lead">Three trades, one standard of care.</p>
+  <div class="container wrap">
+    <div class="p-head"><div><span class="label">Expertise</span><h2>Three trades. One point of contact.</h2></div><p>From the first visit to switch-on, the same craftsman advises, quotes and does the work.</p></div>
+    <div class="p-cards">
+      <a class="p-card" href="/en/new-electrical-installation/">${artNew}<div class="b"><span class="n">01</span><h3>New installation</h3><p>House, flat, extension.</p></div></a>
+      <a class="p-card" href="/en/electrical-rewiring/">${artReno}<div class="b"><span class="n">02</span><h3>Rewiring</h3><p>Fuse box, wiring, compliance.</p></div></a>
+      <a class="p-card" href="/en/emergency-electrician/">${artUrgent}<div class="b"><span class="n">03</span><h3>Repairs</h3><p>Price given before any visit.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container wrap">
+    <div class="p-head"><div><span class="label">Method</span><h2>Precise work, step by step.</h2></div><p>A clear method for a project without surprises.</p></div>
+    <ol class="p-steps">
+      <li><strong>Contact</strong><span>Phone, WhatsApp or form, with a photo.</span></li>
+      <li><strong>Visit</strong><span>On-site inspection of your installation.</span></li>
+      <li><strong>Quote</strong><span>Free and itemised, in English.</span></li>
+      <li><strong>Work</strong><span>Clean worksite, tested installation.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-bottom:var(--section)">
+  <div class="container wrap"><div class="p-dark">
+    <div><span class="label">Wiring standard</span><h2>The NF C 15-100 guide, free.</h2><p>All the rules of the French wiring standard in Legrand's guide (in French).</p>
+      <div class="btn-row" style="margin-top:28px"><a class="btn btn-white" href="${LEGRAND_PDF}" target="_blank" rel="noopener">${sm.doc}<span>Download the PDF</span></a></div></div>
+    <div class="p-doc" aria-hidden="true"><span>PDF · Legrand</span><strong>NF C 15-100 standard guide</strong><span>Sockets, consumer unit, bathroom, lighting…</span></div>
   </div></div>
-  <div class="container wide products">
-    <a class="product" href="/en/new-electrical-installation/"><div class="body"><h3>New installation</h3><p>House, flat, extension. Consuel-ready.</p><span class="more">Learn more</span></div><div class="media">${artNew}</div></a>
-    <a class="product" href="/en/electrical-rewiring/"><div class="body"><h3>Rewiring</h3><p>Fuse box, sockets, wiring: safe and modern.</p><span class="more">Learn more</span></div><div class="media">${artReno}</div></a>
-    <a class="product" href="/en/emergency-electrician/"><div class="body"><h3>Repairs</h3><p>Power cut, tripping breaker. Price given first.</p><span class="more">Learn more</span></div><div class="media">${artUrgent}</div></a>
-  </div>
-</section>
-
-<section class="section gray">
-  <div class="container facts">
-    <div><strong>Free quote</strong><span>Itemised, in English.</span></div>
-    <div><strong>NF C 15-100</strong><span>The French standard, respected.</span></div>
-    <div><strong>English · Français</strong><span>A bilingual service.</span></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container narrow center">
-    <span class="kicker">Wiring standard</span>
-    <h2>The NF C 15-100 guide, free.</h2>
-    <p class="lead" style="margin-bottom:28px">All the rules of the French wiring standard in Legrand's guide (in French).</p>
-    <div class="btn-row"><a class="btn btn-light" href="${LEGRAND_PDF}" target="_blank" rel="noopener">${sm.doc}<span>Download the PDF</span></a></div>
-  </div>
 </section>
 
 ${ctaBand('en')}
