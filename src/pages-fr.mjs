@@ -591,8 +591,6 @@ legal.body = `
     <h2 id="confidentialite">Politique de confidentialité</h2>
     <p>Les informations envoyées via le formulaire de devis servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées et sont conservées 3 ans au maximum après le dernier contact. Conformément au RGPD, vous pouvez y accéder, les rectifier ou les supprimer en appelant le ${site.phone}, et saisir la CNIL (cnil.fr).</p>
     <p>Ce site n'utilise <strong>aucun cookie publicitaire ni traceur</strong>.</p>
-    <h2>Médiation de la consommation</h2>
-    <p>En cas de litige : <span class="todo">[nom et coordonnées du médiateur à compléter]</span>.</p>
   </div>
 </section>`;
 
