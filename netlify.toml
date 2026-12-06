@@ -6,29 +6,5 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Redirection www → domaine principal
-[[redirects]]
-  from = "https://www.beriselec.fr/*"
-  to = "https://beriselec.fr/:splat"
-  status = 301
-  force = true
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    X-Frame-Options = "DENY"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
-    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
-    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'"
-
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/*.html"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+# En-têtes de sécurité, cache et redirection www : voir src/static/_headers et _redirects
+# (copiés dans dist/, ils fonctionnent aussi en dépôt par glisser-déposer).
