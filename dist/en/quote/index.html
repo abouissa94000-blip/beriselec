@@ -57,9 +57,12 @@
 </div></section>
 <section class="section-tight" style="padding-top:0"><div class="container split">
   <div class="card">
-    <form class="form" name="quote-en" method="POST" action="/en/quote/thank-you/" data-netlify="true" netlify-honeypot="website" enctype="multipart/form-data">
-      <input type="hidden" name="form-name" value="quote-en">
-      <p class="hp"><label>Do not fill: <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form" name="quote-en" method="POST" action="https://formsubmit.co/__FORM_EMAIL__" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="New quote request – beriselec.fr">
+      <input type="hidden" name="_next" value="https://beriselec.fr/en/quote/thank-you/">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <p class="hp"><label>Do not fill: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <fieldset class="field" style="border:0;padding:0;margin:0">
         <legend>Type of work</legend>
         <div class="choices" style="margin-top:8px">

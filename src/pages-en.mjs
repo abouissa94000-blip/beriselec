@@ -1,7 +1,7 @@
 import { ico, sm, photo } from './icons.mjs';
 import {
   site, telHref, waHref, btnCall, btnWa, btnQuote, card, checks,
-  faqBlock, answerBox, ctaBand, serviceNode, LEGRAND_PDF,
+  faqBlock, answerBox, ctaBand, serviceNode, LEGRAND_PDF, FORM_ACTION, formHidden,
 } from './lib.mjs';
 
 const artNew = photo('installation-neuve.jpg', 'Electrical conduits for a new installation');
@@ -199,9 +199,8 @@ quote.body = `
 </div></section>
 <section class="section-tight" style="padding-top:0"><div class="container split">
   <div class="card">
-    <form class="form" name="quote-en" method="POST" action="/en/quote/thank-you/" data-netlify="true" netlify-honeypot="website" enctype="multipart/form-data">
-      <input type="hidden" name="form-name" value="quote-en">
-      <p class="hp"><label>Do not fill: <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form" name="quote-en" method="POST" action="${FORM_ACTION}" enctype="multipart/form-data">
+      ${formHidden('en')}
       <fieldset class="field" style="border:0;padding:0;margin:0">
         <legend>Type of work</legend>
         <div class="choices" style="margin-top:8px">
@@ -254,9 +253,9 @@ const legal = {
 legal.body = `
 <section class="section-tight"><div class="container narrow prose">
   <h1>Legal notice</h1>
-  <p>The legally binding version is the <a href="/mentions-legales/" hreflang="fr">French version</a>. Publisher: Beris Elec, Créteil (94000), France. Phone: <a href="${telHref}">${site.phone}</a>. Hosting: Netlify, Inc., San Francisco, USA. The NF C 15-100 guide offered for download is a Legrand document hosted on Legrand's website.</p>
+  <p>The legally binding version is the <a href="/mentions-legales/" hreflang="fr">French version</a>. Publisher: Beris Elec, Créteil (94000), France. Phone: <a href="${telHref}">${site.phone}</a>. Hosting: GitHub, Inc. (GitHub Pages), San Francisco, USA. The NF C 15-100 guide offered for download is a Legrand document hosted on Legrand's website.</p>
   <h2 id="privacy">Privacy policy</h2>
-  <p>Information sent through the quote form is used only to answer your request. It is never sold or shared and is kept for a maximum of 3 years after the last contact. Under the GDPR you may access, correct or delete your data by calling ${site.phone}. This website uses no advertising cookies or trackers.</p>
+  <p>Information sent through the quote form is used only to answer your request and is delivered by e-mail through the FormSubmit service (formsubmit.co). It is never sold or shared and is kept for a maximum of 3 years after the last contact. Under the GDPR you may access, correct or delete your data by calling ${site.phone}. This website uses no advertising cookies or trackers.</p>
 </div></section>`;
 
 export const pagesEn = [home, neuf, reno, urgent, quote, thanks, legal];

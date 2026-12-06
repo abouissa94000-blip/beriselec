@@ -19,6 +19,20 @@ export const site = {
   updatedLabel: { fr: 'décembre 2026', en: 'December 2026' },
 };
 
+// Formulaire de devis : envoyé par FormSubmit (formsubmit.co) vers la boîte mail de l'entreprise.
+export const FORM_ACTION = 'https://formsubmit.co/__FORM_EMAIL__';
+const ORIGIN = 'https://beriselec.fr';
+export const formHidden = (lang) => lang === 'en'
+  ? `<input type="hidden" name="_subject" value="New quote request – beriselec.fr">
+      <input type="hidden" name="_next" value="${ORIGIN}/en/quote/thank-you/">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <p class="hp"><label>Do not fill: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>`
+  : `<input type="hidden" name="_subject" value="Nouvelle demande de devis – beriselec.fr">
+        <input type="hidden" name="_next" value="${ORIGIN}/devis/merci/">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <p class="hp"><label>Ne pas remplir : <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>`;
 export const LEGRAND_PDF = 'https://assets.legrand.com/general/ouidoo/pdf/legrand-guide-norme-nf-c-15-100.pdf';
 
 export const telHref = `tel:${site.phoneIntl}`;

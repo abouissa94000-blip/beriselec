@@ -27,13 +27,13 @@ node src/build.mjs                  # génère le site dans dist/
 cd dist && python3 -m http.server   # aperçu local sur http://localhost:8000
 ```
 
-## Mise en ligne (Netlify, gratuit)
+## Mise en ligne (GitHub Pages, gratuit)
 
-1. Créer un compte sur netlify.com, puis « Add new site » → importer ce dépôt (ou glisser le dossier `dist/`).
-2. Netlify lit `netlify.toml` : build `node src/build.mjs`, dossier `dist`.
-3. Les formulaires de devis fonctionnent automatiquement (Netlify Forms). Dans *Forms → Notifications*, ajouter l'e-mail qui doit recevoir les demandes.
-4. *Domain management* → ajouter `beriselec.fr` et suivre les instructions DNS de votre registrar.
-5. Déclarer le site dans **Google Search Console** et **Bing Webmaster Tools**, puis soumettre `https://beriselec.fr/sitemap.xml`.
+1. Chaque modification poussée sur `main` est publiée automatiquement par `.github/workflows/pages.yml` (build `node src/build.mjs`, dossier `dist`).
+2. Réglage unique du dépôt : *Settings → Pages → Source : GitHub Actions*, domaine personnalisé `beriselec.fr`, puis *Enforce HTTPS*.
+3. DNS chez OVH : enregistrements `A` de `beriselec.fr` vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, et `www` en `CNAME` vers `abouissa94000-blip.github.io.`
+4. Formulaire de devis : envoyé par FormSubmit (`FORM_ACTION` dans `src/lib.mjs`). La première demande déclenche un e-mail d'activation à confirmer.
+5. Google Search Console : propriété « Domaine » validée par TXT chez OVH, sitemap `https://beriselec.fr/sitemap.xml`.
 
 ## SEO / GEO intégrés
 

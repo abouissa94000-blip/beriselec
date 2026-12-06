@@ -1,7 +1,7 @@
 import { ico, sm, photo, artNew, artReno, artUrgent, artMap } from './icons.mjs';
 import {
   site, telHref, waHref, btnCall, btnWa, btnQuote, tile, card, checks,
-  priceTable, faqBlock, answerBox, ctaBand, zonesPills, serviceNode, LEGRAND_PDF,
+  priceTable, faqBlock, answerBox, ctaBand, zonesPills, serviceNode, LEGRAND_PDF, FORM_ACTION, formHidden,
 } from './lib.mjs';
 
 const M = site.updatedLabel.fr;
@@ -514,9 +514,8 @@ devis.body = `
 <section class="section-tight" style="padding-top:0">
   <div class="container split">
     <div class="card">
-      <form class="form" name="devis" method="POST" action="/devis/merci/" data-netlify="true" netlify-honeypot="site-web" enctype="multipart/form-data">
-        <input type="hidden" name="form-name" value="devis">
-        <p class="hp"><label>Ne pas remplir : <input type="text" name="site-web" tabindex="-1" autocomplete="off"></label></p>
+      <form class="form" name="devis" method="POST" action="${FORM_ACTION}" enctype="multipart/form-data">
+        ${formHidden('fr')}
         <fieldset class="field" style="border:0;padding:0;margin:0">
           <legend>Type de travaux</legend>
           <div class="choices" style="margin-top:8px">
@@ -585,11 +584,11 @@ legal.body = `
     SIRET : 109 364 026 00012 · Code APE : 4321A (travaux d'installation électrique) · TVA non applicable, art. 293 B du CGI<br>
     Téléphone : <a href="${telHref}">${site.phone}</a></p>
     <h2>Hébergement</h2>
-    <p>Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
+    <p>GitHub, Inc. (GitHub Pages) — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
     <h2>Propriété intellectuelle</h2>
     <p>Les textes, photos et le logo de ce site sont la propriété de Beris Elec. Le guide NF C 15-100 proposé en téléchargement est un document de Legrand, hébergé sur le site de Legrand.</p>
     <h2 id="confidentialite">Politique de confidentialité</h2>
-    <p>Les informations envoyées via le formulaire de devis servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées et sont conservées 3 ans au maximum après le dernier contact. Conformément au RGPD, vous pouvez y accéder, les rectifier ou les supprimer en appelant le ${site.phone}, et saisir la CNIL (cnil.fr).</p>
+    <p>Les informations envoyées via le formulaire de devis servent uniquement à répondre à votre demande. Elles sont transmises par e-mail via le service FormSubmit (formsubmit.co). Elles ne sont ni vendues ni cédées et sont conservées 3 ans au maximum après le dernier contact. Conformément au RGPD, vous pouvez y accéder, les rectifier ou les supprimer en appelant le ${site.phone}, et saisir la CNIL (cnil.fr).</p>
     <p>Ce site n'utilise <strong>aucun cookie publicitaire ni traceur</strong>.</p>
   </div>
 </section>`;
