@@ -579,7 +579,7 @@ legal.body = `
   <div class="container narrow prose">
     <h1>Mentions légales</h1>
     <h2>Éditeur du site</h2>
-    <p><strong>Beris Elec</strong> — <span class="todo">[forme juridique à compléter]</span><br>
+    <p><strong>Beris Elec</strong> — Amin Abadi, entrepreneur individuel (EI, micro-entreprise)<br>
     Dirigeant et responsable de la publication : Amin Abadi<br>
     Adresse : 19 rue Emmanuel Chabrier, 94000 Créteil<br>
     SIRET : <span class="todo">[à compléter]</span> · TVA : <span class="todo">[à compléter ou « TVA non applicable, art. 293 B du CGI »]</span><br>
