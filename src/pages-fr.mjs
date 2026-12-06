@@ -571,7 +571,7 @@ merci.body = `
 const legal = {
   path: '/mentions-legales/', alt: '/en/legal-notice/', lang: 'fr',
   title: 'Mentions légales et confidentialité | Beris Elec',
-  description: 'Mentions légales, hébergement, assurance et politique de confidentialité du site beriselec.fr, édité par Beris Elec, électricien à Créteil (94).',
+  description: 'Mentions légales, hébergement et politique de confidentialité du site beriselec.fr, édité par Beris Elec, électricien entrepreneur individuel à Créteil (94).',
   crumbs: [['Accueil', '/'], ['Mentions légales', '/mentions-legales/']],
 };
 legal.body = `
@@ -584,8 +584,6 @@ legal.body = `
     Adresse : 19 rue Emmanuel Chabrier, 94000 Créteil<br>
     SIRET : 109 364 026 00012 · Code APE : 4321A (travaux d'installation électrique) · TVA non applicable, art. 293 B du CGI<br>
     Téléphone : <a href="${telHref}">${site.phone}</a></p>
-    <h2>Assurance professionnelle</h2>
-    <p>Assurance responsabilité civile décennale : <span class="todo">[assureur, n° de contrat et zone couverte à compléter]</span>.</p>
     <h2>Hébergement</h2>
     <p>Netlify, Inc. — 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
     <h2>Propriété intellectuelle</h2>
