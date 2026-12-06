@@ -143,7 +143,7 @@ const reno = {
   faq: [
     ['Quand faut-il refaire l\'électricité d\'un logement ?', 'Si votre logement a plus de 30 ans sans travaux, des fusibles, des prises sans terre, des fils gainés de tissu, ou si le disjoncteur saute souvent. Pour vendre ou louer, un diagnostic électrique est obligatoire si l\'installation a plus de 15 ans.'],
     ['Peut-on rester dans le logement pendant les travaux ?', 'Souvent oui : le chantier avance pièce par pièce et le courant est rétabli chaque soir dans les pièces de vie lorsque c\'est possible.'],
-    ['Quelle TVA pour une rénovation électrique ?', 'Pour un logement achevé depuis plus de 2 ans, la TVA est de 10 % sur la main-d\'œuvre et le matériel fourni par l\'électricien.'],
+    ['Faut-il ajouter la TVA au devis ?', 'Non. Beris Elec est une micro-entreprise non assujettie à la TVA (art. 293 B du CGI) : le prix indiqué sur le devis est le prix final, sans TVA à ajouter.'],
   ],
   schema: [],
 };
@@ -582,7 +582,7 @@ legal.body = `
     <p><strong>Beris Elec</strong> — Amin Abadi, entrepreneur individuel (EI, micro-entreprise)<br>
     Dirigeant et responsable de la publication : Amin Abadi<br>
     Adresse : 19 rue Emmanuel Chabrier, 94000 Créteil<br>
-    SIRET : <span class="todo">[à compléter]</span> · TVA : <span class="todo">[à compléter ou « TVA non applicable, art. 293 B du CGI »]</span><br>
+    SIRET : <span class="todo">[à compléter]</span> · TVA non applicable, art. 293 B du CGI<br>
     Téléphone : <a href="${telHref}">${site.phone}</a></p>
     <h2>Assurance professionnelle</h2>
     <p>Assurance responsabilité civile décennale : <span class="todo">[assureur, n° de contrat et zone couverte à compléter]</span>.</p>

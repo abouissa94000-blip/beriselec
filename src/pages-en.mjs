@@ -117,7 +117,7 @@ const reno = {
   crumbs: [crumbsHome, ['Electrical rewiring', '/en/electrical-rewiring/']],
   faq: [
     ['When should a flat be rewired?', 'If the installation is over 30 years old, still has fuses, sockets without earth or fabric-insulated wires, or if breakers trip often. An electrical diagnostic is mandatory when selling or letting if the installation is over 15 years old.'],
-    ['What VAT rate applies?', '10% for renovation work in homes completed more than 2 years ago, 20% for new builds.'],
+    ['Is VAT added to the quote?', 'No. Beris Elec is a micro-enterprise not subject to VAT (article 293 B of the French tax code): the price on the quote is the final price.'],
   ],
   schema: [],
 };
