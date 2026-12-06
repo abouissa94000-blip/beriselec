@@ -9,7 +9,7 @@ const mark = `<svg viewBox="0 0 48 48" width="100%" height="100%"><rect width="4
 const base = `<style>@font-face{font-family:J;src:url(${font});font-weight:200 800}*{margin:0;box-sizing:border-box}body{font-family:J,sans-serif}</style>`;
 
 const og = `${base}<div style="width:1200px;height:630px;background:#fff;padding:72px 80px;position:relative;overflow:hidden;color:#1d1d1f;text-align:center">
-<div style="display:flex;justify-content:center;align-items:center;gap:18px;font-size:52px;font-weight:700;letter-spacing:-0.05em;color:#1d1d1f"><span>beris<span style="color:#0071e3">elec</span></span></div>
+<div style="display:flex;justify-content:center;align-items:center;gap:18px;font-size:52px;font-weight:700;letter-spacing:-0.05em;color:#1d1d1f"><span>beris <span style="color:#0071e3">elec</span></span></div>
 <div style="margin-top:64px;font-size:84px;font-weight:600;letter-spacing:-0.04em;line-height:1.04">Électricien.<br>Installation électrique.</div>
 <div style="margin-top:28px;font-size:30px;font-weight:400;color:#6e6e73">Créteil · Paris · Île-de-France</div>
 <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:56px;background:#0071e3;color:#fff;font-size:32px;font-weight:600;padding:18px 34px;border-radius:800px">07 66 88 28 56</div>

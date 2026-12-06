@@ -407,7 +407,7 @@ export const layout = (page, assets) => {
   <div class="banner">${L.banner}</div>
   <header class="header">
     <div class="container header-inner">
-      <a class="logo" href="${isEn ? '/en/' : '/'}"><span>beris<b>elec</b><span class="sr-only"> – ${isEn ? 'home' : 'accueil'}</span></span></a>
+      <a class="logo" href="${isEn ? '/en/' : '/'}"><span>beris <b>elec</b><span class="sr-only"> – ${isEn ? 'home' : 'accueil'}</span></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">${sm.menu}<span>${L.menu}</span></button>
       <nav class="nav" id="nav" aria-label="${isEn ? 'Main navigation' : 'Navigation principale'}"><ul>${navItems}</ul></nav>
       <div class="header-actions">
@@ -425,7 +425,7 @@ ${page.body}
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="logo" href="${isEn ? '/en/' : '/'}"><span>beris<b>elec</b></span></a>
+          <a class="logo" href="${isEn ? '/en/' : '/'}"><span>beris <b>elec</b></span></a>
           <p class="muted small" style="margin-top:16px;max-width:36ch">${L.footerAbout}</p>
           <address>
             <a href="${telHref}">${site.phone}</a><br>
