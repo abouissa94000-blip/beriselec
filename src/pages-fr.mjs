@@ -89,15 +89,13 @@ const neuf = {
 };
 neuf.schema.push(serviceNode(neuf, { name: 'Installation électrique neuve', description: neuf.description, areas: ['Île-de-France', 'Paris', 'Val-de-Marne', 'Créteil'] }));
 neuf.body = `
-<section class="page-hero">
-  <div class="container page-hero-grid">
-    <div>
-      <span class="kicker">Installation neuve</span>
-      <h1>Installation électrique neuve.</h1>
-      <p class="lead">Construction, extension, combles ou sous-sol : une installation complète, conforme à la norme NF C 15-100 et prête pour le Consuel.</p>
-      <div class="btn-row">${btnQuote('fr')}${btnCall('fr', 'btn-light')}</div>
-    </div>
-    <div class="art">${artNew}</div>
+<section class="p-hero p-hero-sm">
+  ${artNew}
+  <div class="container wrap">
+    <span class="label">Installation neuve</span>
+    <h1>Installation électrique neuve.</h1>
+    <p class="lead">Construction, extension, combles ou sous-sol : une installation complète, conforme à la norme NF C 15-100 et prête pour le Consuel.</p>
+    <div class="btn-row">${btnQuote('fr', 'btn-white')}${btnCall('fr', 'btn-ghost')}</div>
   </div>
 </section>
 <section class="section-tight">
@@ -151,15 +149,13 @@ const reno = {
 };
 reno.schema.push(serviceNode(reno, { name: 'Rénovation électrique', description: reno.description, areas: ['Île-de-France', 'Paris', 'Val-de-Marne', 'Créteil'] }));
 reno.body = `
-<section class="page-hero">
-  <div class="container page-hero-grid">
-    <div>
-      <span class="kicker">Rénovation</span>
-      <h1>Rénovation électrique.</h1>
-      <p class="lead">Fusibles, prises sans terre, tableau qui disjoncte : votre installation remise à neuf et en sécurité, en appartement comme en maison.</p>
-      <div class="btn-row">${btnQuote('fr')}${btnCall('fr', 'btn-light')}</div>
-    </div>
-    <div class="art">${artReno}</div>
+<section class="p-hero p-hero-sm">
+  ${artReno}
+  <div class="container wrap">
+    <span class="label">Rénovation</span>
+    <h1>Rénovation électrique.</h1>
+    <p class="lead">Fusibles, prises sans terre, tableau qui disjoncte : votre installation remise à neuf et en sécurité, en appartement comme en maison.</p>
+    <div class="btn-row">${btnQuote('fr', 'btn-white')}${btnCall('fr', 'btn-ghost')}</div>
   </div>
 </section>
 <section class="section-tight">
@@ -209,15 +205,13 @@ const depannage = {
 };
 depannage.schema.push(serviceNode(depannage, { name: 'Dépannage électrique', type: 'Dépannage électrique d\'urgence', description: depannage.description, areas: ['Île-de-France', 'Paris', 'Val-de-Marne', 'Créteil'] }));
 depannage.body = `
-<section class="page-hero">
-  <div class="container page-hero-grid">
-    <div>
-      <span class="kicker">Dépannage</span>
-      <h1>Dépannage électrique.</h1>
-      <p class="lead">Plus de courant, disjoncteur qui saute, odeur de brûlé ? Appelez directement l'électricien. Le prix est annoncé avant de venir.</p>
-      <div class="btn-row">${btnCall('fr', 'btn-primary')}${btnWa('fr')}</div>
-    </div>
-    <div class="art">${artUrgent}</div>
+<section class="p-hero p-hero-sm">
+  ${artUrgent}
+  <div class="container wrap">
+    <span class="label">Dépannage</span>
+    <h1>Dépannage électrique.</h1>
+    <p class="lead">Plus de courant, disjoncteur qui saute, odeur de brûlé ? Appelez directement l'électricien. Le prix est annoncé avant de venir.</p>
+    <div class="btn-row">${btnCall('fr', 'btn-white')}${btnWa('fr', 'btn-ghost')}</div>
   </div>
 </section>
 <section class="section-tight">
@@ -286,15 +280,13 @@ const villePages = villes.map((v) => {
   };
   p.schema.push(serviceNode(p, { name: `Électricien à ${v.name}`, type: 'Électricité générale', description: p.description, areas: [v.name, v.dept] }));
   p.body = `
-<section class="page-hero">
-  <div class="container page-hero-grid">
-    <div>
-      <span class="kicker">${v.dept}</span>
-      <h1>Électricien à ${v.name}.</h1>
-      <p class="lead">${v.intro}</p>
-      <div class="btn-row">${btnCall('fr', 'btn-primary')}${btnWa('fr')}</div>
-    </div>
-    <div class="art">${artMap}</div>
+<section class="p-hero p-hero-sm">
+  ${artMap}
+  <div class="container wrap">
+    <span class="label">${v.dept}</span>
+    <h1>Électricien à ${v.name}.</h1>
+    <p class="lead">${v.intro}</p>
+    <div class="btn-row">${btnCall('fr', 'btn-white')}${btnWa('fr', 'btn-ghost')}</div>
   </div>
 </section>
 <section class="section-tight">
@@ -329,7 +321,7 @@ const zones = {
 zones.body = `
 <section class="page-hero center">
   <div class="container narrow">
-    <span class="kicker">Zones d'intervention</span>
+    <span class="label">Zones d'intervention</span>
     <h1>De Créteil à toute l'Île-de-France.</h1>
     <p class="lead">Val-de-Marne et Paris en priorité, le reste de la région sur rendez-vous.</p>
   </div>
@@ -369,7 +361,7 @@ const guideNorme = {
 guideNorme.body = `
 <article class="section-tight">
   <div class="container narrow prose">
-    <span class="kicker">Guide · Réglementation</span>
+    <span class="label">Guide · Réglementation</span>
     <h1>${guideNorme.h1}</h1>
     <p class="meta">Par Beris Elec, électricien à Créteil · ${M}</p>
     ${answerBox('Réponse courte', 'La <strong>NF C 15-100</strong> fixe les règles des installations électriques dans les logements. Sa version révisée, publiée en <strong>août 2024</strong>, est obligatoire depuis <strong>septembre 2025</strong> pour les installations neuves et rénovées.')}
@@ -420,7 +412,7 @@ const guideDisj = {
 guideDisj.body = `
 <article class="section-tight">
   <div class="container narrow prose">
-    <span class="kicker">Guide · Dépannage</span>
+    <span class="label">Guide · Dépannage</span>
     <h1>${guideDisj.h1}</h1>
     <p class="meta">Par Beris Elec, électricien à Créteil · ${M}</p>
     ${answerBox('Réponse courte', 'Un disjoncteur saute à cause d\'une <strong>surcharge</strong>, d\'un <strong>court-circuit</strong> ou d\'un <strong>défaut d\'isolement</strong>. Débranchez les appareils, coupez tous les disjoncteurs, réarmez le différentiel, puis remettez les circuits <strong>un par un</strong>. Si le problème persiste, appelez un électricien.')}
@@ -457,7 +449,7 @@ const guidesIndex = {
 guidesIndex.body = `
 <section class="page-hero center">
   <div class="container narrow">
-    <span class="kicker">Guides</span>
+    <span class="label">Guides</span>
     <h1>Des réponses claires.</h1>
     <p class="lead">Les questions qu'on me pose le plus souvent, expliquées simplement.</p>
   </div>
@@ -481,13 +473,14 @@ const about = {
   crumbs: [['Accueil', '/'], ['À propos', '/a-propos/']],
 };
 about.body = `
-<section class="page-hero center">
-  <div class="container narrow">
-    <span class="kicker">À propos</span>
+<section class="p-hero p-hero-sm">
+  ${photo('portrait.jpg', 'Électricien posant un luminaire', { sizes: '100vw' })}
+  <div class="container wrap">
+    <span class="label">À propos</span>
     <h1>Un électricien passionné.</h1>
     <p class="lead">Beris Elec est une entreprise d'électricité indépendante créée à Créteil. Derrière le nom, un artisan qui travaille seul et qui aime son métier.</p>
+    <div class="btn-row">${btnQuote('fr', 'btn-white')}${btnCall('fr', 'btn-ghost')}</div>
   </div>
-  <div class="container"><div class="hero-photo" style="margin-top:48px">${photo('portrait.jpg', 'Électricien posant un luminaire', { sizes: '(max-width: 1080px) 100vw, 1000px' })}</div></div>
 </section>
 <section class="section-tight">
   <div class="container">

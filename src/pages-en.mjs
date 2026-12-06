@@ -85,12 +85,15 @@ const neuf = {
 };
 neuf.schema.push(serviceNode(neuf, { name: 'New electrical installation', description: neuf.description, areas: ['Île-de-France', 'Paris'] }));
 neuf.body = `
-<section class="page-hero"><div class="container page-hero-grid"><div>
-  <span class="kicker">New installation</span>
-  <h1>New electrical installation.</h1>
-  <p class="lead">New build, extension or conversion: a complete installation, compliant with NF C 15-100 and ready for the Consuel inspection.</p>
-  <div class="btn-row">${btnQuote('en')}${btnCall('en', 'btn-light')}</div>
-</div><div class="art">${artNew}</div></div></section>
+<section class="p-hero p-hero-sm">
+  ${artNew}
+  <div class="container wrap">
+    <span class="label">New installation</span>
+    <h1>New electrical installation.</h1>
+    <p class="lead">New build, extension or conversion: a complete installation, compliant with NF C 15-100 and ready for the Consuel inspection.</p>
+    <div class="btn-row">${btnQuote('en', 'btn-white')}${btnCall('en', 'btn-ghost')}</div>
+  </div>
+</section>
 <section class="section-tight"><div class="container narrow prose">
   ${answerBox('In short', 'Beris Elec handles the whole electrical package: consumer unit, wiring, sockets, lighting, heating, ventilation, data network and <strong>Consuel</strong> certification. Free quote.')}
   <h2>What's included</h2>
@@ -120,12 +123,15 @@ const reno = {
 };
 reno.schema.push(serviceNode(reno, { name: 'Electrical rewiring', description: reno.description, areas: ['Île-de-France', 'Paris'] }));
 reno.body = `
-<section class="page-hero"><div class="container page-hero-grid"><div>
-  <span class="kicker">Rewiring</span>
-  <h1>Electrical rewiring.</h1>
-  <p class="lead">Old fuse box, fabric wiring, sockets without earth: your installation made safe and modern, explained in English.</p>
-  <div class="btn-row">${btnQuote('en')}${btnCall('en', 'btn-light')}</div>
-</div><div class="art">${artReno}</div></div></section>
+<section class="p-hero p-hero-sm">
+  ${artReno}
+  <div class="container wrap">
+    <span class="label">Rewiring</span>
+    <h1>Electrical rewiring.</h1>
+    <p class="lead">Old fuse box, fabric wiring, sockets without earth: your installation made safe and modern, explained in English.</p>
+    <div class="btn-row">${btnQuote('en', 'btn-white')}${btnCall('en', 'btn-ghost')}</div>
+  </div>
+</section>
 <section class="section-tight"><div class="container narrow prose">
   ${answerBox('In short', 'Full rewiring includes removal of old wiring, a <strong>new consumer unit</strong>, earthed sockets and <strong>NF C 15-100</strong> compliance. Or a targeted safety upgrade when that is enough.')}
   <h2>Warning signs</h2>
@@ -158,12 +164,15 @@ const urgent = {
 };
 urgent.schema.push(serviceNode(urgent, { name: 'Emergency electrical repair', description: urgent.description, areas: ['Île-de-France', 'Paris'] }));
 urgent.body = `
-<section class="page-hero"><div class="container page-hero-grid"><div>
-  <span class="kicker">Repairs</span>
-  <h1>Emergency electrician.</h1>
-  <p class="lead">No power, tripping breaker, burning smell? Call the electrician directly. The price is given before any visit.</p>
-  <div class="btn-row">${btnCall('en', 'btn-primary')}${btnWa('en')}</div>
-</div><div class="art">${artUrgent}</div></div></section>
+<section class="p-hero p-hero-sm">
+  ${artUrgent}
+  <div class="container wrap">
+    <span class="label">Repairs</span>
+    <h1>Emergency electrician.</h1>
+    <p class="lead">No power, tripping breaker, burning smell? Call the electrician directly. The price is given before any visit.</p>
+    <div class="btn-row">${btnCall('en', 'btn-white')}${btnWa('en', 'btn-ghost')}</div>
+  </div>
+</section>
 <section class="section-tight"><div class="container narrow prose">
   ${answerBox('Emergency', `Burning smell, smoke or sparks: <strong>switch off the main breaker</strong> and call <a href="${telHref}"><strong>${site.phone}</strong></a>. In case of fire, call <strong>18</strong> or <strong>112</strong> first.`)}
   <h2>My commitments</h2>

@@ -134,7 +134,7 @@ p { margin: 0 0 1em; }
 .more::after { content: " ›"; }
 
 /* ---------- Étiquettes ---------- */
-.kicker, .eyebrow { display: block; font-size: .95rem; font-weight: 600; color: var(--muted); margin-bottom: 10px; letter-spacing: -0.01em; }
+.kicker, .eyebrow { display: block; font-size: .78rem; font-weight: 600; color: var(--blue); margin-bottom: 14px; letter-spacing: .16em; text-transform: uppercase; }
 .eyebrow { color: var(--blue); }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
 .center .pills { justify-content: center; }
@@ -227,7 +227,7 @@ td { color: var(--ink-2); }
 .faq .answer p:last-child { margin-bottom: 0; }
 
 /* ---------- Fil d'Ariane ---------- */
-.crumbs { font-size: .8rem; color: var(--muted); padding-top: 18px; }
+.crumbs { font-size: .8rem; color: var(--muted); padding-block: 14px; }
 .crumbs ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .crumbs li + li::before { content: "›"; margin-right: 6px; }
 .crumbs a { color: var(--muted); }
@@ -384,3 +384,10 @@ span.nw { white-space: nowrap; display: inline !important; color: inherit !impor
   .p-steps { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) { .p-hero h1 { font-size: 2.6rem; } .p-hero .btn-row .btn { flex: 1 1 100%; } }
+
+/* Premium : pages intérieures */
+.p-hero-sm { min-height: min(64vh, 560px); }
+.p-hero-sm h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); }
+.crumbs + main .p-hero-sm, .p-hero-sm { margin-top: 0; }
+.answer-box { border-left: 3px solid var(--blue); border-radius: 0 var(--r) var(--r) 0; }
+.prose h2 { letter-spacing: -0.03em; }
