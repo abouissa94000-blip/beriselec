@@ -20,7 +20,7 @@ export const site = {
 };
 
 // Formulaire de devis : envoyé par FormSubmit (formsubmit.co) vers la boîte mail de l'entreprise.
-export const FORM_ACTION = 'https://formsubmit.co/__FORM_EMAIL__';
+export const FORM_ACTION = 'https://formsubmit.co/amin_abadi00@yahoo.fr';
 const ORIGIN = 'https://beriselec.fr';
 export const formHidden = (lang) => lang === 'en'
   ? `<input type="hidden" name="_subject" value="New quote request – beriselec.fr">
