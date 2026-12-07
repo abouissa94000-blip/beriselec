@@ -1,0 +1,6 @@
+# Signaler un problème de sécurité sur beriselec.fr
+Contact: tel:+33766882856
+Contact: https://beriselec.fr/devis/
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://beriselec.fr/.well-known/security.txt

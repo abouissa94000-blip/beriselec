@@ -1,4 +1,7 @@
 // Beris Elec — seul script du site (menu mobile, envoi du formulaire). Le site fonctionne sans JS.
+// Protection anti-« clickjacking » : le site refuse d'être affiché dans le cadre d'un autre site.
+if (window.top !== window.self) { try { window.top.location = window.self.location; } catch (e) { document.documentElement.style.display = 'none'; } }
+
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');
