@@ -391,3 +391,4 @@ span.nw { white-space: nowrap; display: inline !important; color: inherit !impor
 .crumbs + main .p-hero-sm, .p-hero-sm { margin-top: 0; }
 .answer-box { border-left: 3px solid var(--blue); border-radius: 0 var(--r) var(--r) 0; }
 .prose h2 { letter-spacing: -0.03em; }
+.form-error { color: #c4152a; font-weight: 600; margin-top: 12px; }
