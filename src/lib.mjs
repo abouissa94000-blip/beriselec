@@ -29,12 +29,12 @@ export const formHidden = (lang) => lang === 'en'
       <input type="hidden" name="subject" value="New quote request – beriselec.fr">
       <input type="hidden" name="from_name" value="beriselec.fr (EN)">
       <input type="hidden" name="redirect" value="${ORIGIN}/en/quote/thank-you/">
-      <p class="hp"><label>Do not fill: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>`
+      <p class="hp"><label>Do not fill: <input type="checkbox" name="botcheck" tabindex="-1"></label></p>`
   : `<input type="hidden" name="access_key" value="${FORM_KEY}">
         <input type="hidden" name="subject" value="Nouvelle demande de devis – beriselec.fr">
         <input type="hidden" name="from_name" value="beriselec.fr">
         <input type="hidden" name="redirect" value="${ORIGIN}/devis/merci/">
-        <p class="hp"><label>Ne pas remplir : <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>`;
+        <p class="hp"><label>Ne pas remplir : <input type="checkbox" name="botcheck" tabindex="-1"></label></p>`;
 export const LEGRAND_PDF = 'https://assets.legrand.com/general/ouidoo/pdf/legrand-guide-norme-nf-c-15-100.pdf';
 
 export const telHref = `tel:${site.phoneIntl}`;
@@ -393,6 +393,8 @@ export const layout = (page, assets) => {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>${esc(page.title)}</title>
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">${hreflang}
