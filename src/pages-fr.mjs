@@ -514,7 +514,7 @@ devis.body = `
 <section class="section-tight" style="padding-top:0">
   <div class="container split">
     <div class="card">
-      <form class="form" name="devis" method="POST" action="${FORM_ACTION}" enctype="multipart/form-data">
+      <form class="form" name="devis" method="POST" action="${FORM_ACTION}">
         ${formHidden('fr')}
         <fieldset class="field" style="border:0;padding:0;margin:0">
           <legend>Type de travaux</legend>
@@ -536,7 +536,7 @@ devis.body = `
           <div class="field"><label for="f-ville">Ville ou code postal</label><input type="text" id="f-ville" name="ville" autocomplete="address-level2" required></div>
         </div>
         <div class="field"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" placeholder="Ex. : maison de 100 m² en construction, je cherche un électricien pour toute l'installation." required></textarea></div>
-        <div class="field"><label for="f-photo">Photo (tableau, pièce, plan) <span class="muted">— facultatif</span></label><input id="f-photo" name="photo" type="file" accept="image/*,.pdf"></div>
+        <p class="muted">Une photo du tableau ou de la pièce ? Envoyez-la sur <a href="${waHref('fr')}" rel="noopener" target="_blank">WhatsApp</a>.</p>
         <label class="consent"><input type="checkbox" name="consentement" value="oui" required><span>J'accepte que mes informations soient utilisées pour être recontacté au sujet de ma demande. Voir la <a href="/mentions-legales/#confidentialite">politique de confidentialité</a>.</span></label>
         <div><button class="btn btn-primary" type="submit">Envoyer ma demande</button></div>
       </form>
@@ -588,7 +588,7 @@ legal.body = `
     <h2>Propriété intellectuelle</h2>
     <p>Les textes, photos et le logo de ce site sont la propriété de Beris Elec. Le guide NF C 15-100 proposé en téléchargement est un document de Legrand, hébergé sur le site de Legrand.</p>
     <h2 id="confidentialite">Politique de confidentialité</h2>
-    <p>Les informations envoyées via le formulaire de devis servent uniquement à répondre à votre demande. Elles sont transmises par e-mail via le service FormSubmit (formsubmit.co). Elles ne sont ni vendues ni cédées et sont conservées 3 ans au maximum après le dernier contact. Conformément au RGPD, vous pouvez y accéder, les rectifier ou les supprimer en appelant le ${site.phone}, et saisir la CNIL (cnil.fr).</p>
+    <p>Les informations envoyées via le formulaire de devis servent uniquement à répondre à votre demande. Elles sont transmises par e-mail via le service Web3Forms (web3forms.com). Elles ne sont ni vendues ni cédées et sont conservées 3 ans au maximum après le dernier contact. Conformément au RGPD, vous pouvez y accéder, les rectifier ou les supprimer en appelant le ${site.phone}, et saisir la CNIL (cnil.fr).</p>
     <p>Ce site n'utilise <strong>aucun cookie publicitaire ni traceur</strong>.</p>
   </div>
 </section>`;

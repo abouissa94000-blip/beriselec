@@ -57,12 +57,12 @@
 </div></section>
 <section class="section-tight" style="padding-top:0"><div class="container split">
   <div class="card">
-    <form class="form" name="quote-en" method="POST" action="https://formsubmit.co/amin_abadi00@yahoo.fr" enctype="multipart/form-data">
-      <input type="hidden" name="_subject" value="New quote request – beriselec.fr">
-      <input type="hidden" name="_next" value="https://beriselec.fr/en/quote/thank-you/">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
-      <p class="hp"><label>Do not fill: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form" name="quote-en" method="POST" action="https://api.web3forms.com/submit">
+      <input type="hidden" name="access_key" value="b287de48-c223-4111-88d7-fc5fb90f0aa4">
+      <input type="hidden" name="subject" value="New quote request – beriselec.fr">
+      <input type="hidden" name="from_name" value="beriselec.fr (EN)">
+      <input type="hidden" name="redirect" value="https://beriselec.fr/en/quote/thank-you/">
+      <p class="hp"><label>Do not fill: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
       <fieldset class="field" style="border:0;padding:0;margin:0">
         <legend>Type of work</legend>
         <div class="choices" style="margin-top:8px">
@@ -82,7 +82,7 @@
         <div class="field"><label for="e-city">City or postcode</label><input type="text" id="e-city" name="city" required></div>
       </div>
       <div class="field"><label for="e-msg">Your project</label><textarea id="e-msg" name="message" required placeholder="E.g. 60 m² flat in Paris 11e, old fuse box, we'd like to rewire before moving in."></textarea></div>
-      <div class="field"><label for="e-photo">Photo (fuse box, room, plan) <span class="muted">— optional</span></label><input id="e-photo" name="photo" type="file" accept="image/*,.pdf"></div>
+      <p class="muted">A photo of your fuse box or room? Send it on <a href="https://wa.me/33766882856?text=Hello%20Beris%20Elec%2C%20I%20would%20like%20a%20quote%20for%20electrical%20work." rel="noopener" target="_blank">WhatsApp</a>.</p>
       <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details may be used to contact me about my request. See the <a href="/en/legal-notice/#privacy">privacy policy</a>.</span></label>
       <div><button class="btn btn-primary" type="submit">Send my request</button></div>
     </form>

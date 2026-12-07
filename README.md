@@ -32,7 +32,7 @@ cd dist && python3 -m http.server   # aperçu local sur http://localhost:8000
 1. Chaque modification poussée sur `main` est publiée automatiquement par `.github/workflows/pages.yml` (build `node src/build.mjs`, dossier `dist`).
 2. Réglage unique du dépôt : *Settings → Pages → Source : GitHub Actions*, domaine personnalisé `beriselec.fr`, puis *Enforce HTTPS*.
 3. DNS chez OVH : enregistrements `A` de `beriselec.fr` vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, et `www` en `CNAME` vers `abouissa94000-blip.github.io.`
-4. Formulaire de devis : envoyé par FormSubmit (`FORM_ACTION` dans `src/lib.mjs`). La première demande déclenche un e-mail d'activation à confirmer.
+4. Formulaire de devis : envoyé par Web3Forms (`FORM_ACTION` et clé dans `src/lib.mjs`). L'adresse de réception se règle sur web3forms.com.
 5. Google Search Console : propriété « Domaine » validée par TXT chez OVH, sitemap `https://beriselec.fr/sitemap.xml`.
 
 ## SEO / GEO intégrés

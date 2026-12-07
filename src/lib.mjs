@@ -19,20 +19,22 @@ export const site = {
   updatedLabel: { fr: 'décembre 2026', en: 'December 2026' },
 };
 
-// Formulaire de devis : envoyé par FormSubmit (formsubmit.co) vers la boîte mail de l'entreprise.
-export const FORM_ACTION = 'https://formsubmit.co/amin_abadi00@yahoo.fr';
+// Formulaire de devis : envoyé par Web3Forms (web3forms.com) vers la boîte mail de l'entreprise.
+// La clé d'accès est publique par conception (elle ne permet que d'envoyer un message).
+export const FORM_ACTION = 'https://api.web3forms.com/submit';
+const FORM_KEY = 'b287de48-c223-4111-88d7-fc5fb90f0aa4';
 const ORIGIN = 'https://beriselec.fr';
 export const formHidden = (lang) => lang === 'en'
-  ? `<input type="hidden" name="_subject" value="New quote request – beriselec.fr">
-      <input type="hidden" name="_next" value="${ORIGIN}/en/quote/thank-you/">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
-      <p class="hp"><label>Do not fill: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>`
-  : `<input type="hidden" name="_subject" value="Nouvelle demande de devis – beriselec.fr">
-        <input type="hidden" name="_next" value="${ORIGIN}/devis/merci/">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <p class="hp"><label>Ne pas remplir : <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>`;
+  ? `<input type="hidden" name="access_key" value="${FORM_KEY}">
+      <input type="hidden" name="subject" value="New quote request – beriselec.fr">
+      <input type="hidden" name="from_name" value="beriselec.fr (EN)">
+      <input type="hidden" name="redirect" value="${ORIGIN}/en/quote/thank-you/">
+      <p class="hp"><label>Do not fill: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>`
+  : `<input type="hidden" name="access_key" value="${FORM_KEY}">
+        <input type="hidden" name="subject" value="Nouvelle demande de devis – beriselec.fr">
+        <input type="hidden" name="from_name" value="beriselec.fr">
+        <input type="hidden" name="redirect" value="${ORIGIN}/devis/merci/">
+        <p class="hp"><label>Ne pas remplir : <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>`;
 export const LEGRAND_PDF = 'https://assets.legrand.com/general/ouidoo/pdf/legrand-guide-norme-nf-c-15-100.pdf';
 
 export const telHref = `tel:${site.phoneIntl}`;

@@ -199,7 +199,7 @@ quote.body = `
 </div></section>
 <section class="section-tight" style="padding-top:0"><div class="container split">
   <div class="card">
-    <form class="form" name="quote-en" method="POST" action="${FORM_ACTION}" enctype="multipart/form-data">
+    <form class="form" name="quote-en" method="POST" action="${FORM_ACTION}">
       ${formHidden('en')}
       <fieldset class="field" style="border:0;padding:0;margin:0">
         <legend>Type of work</legend>
@@ -220,7 +220,7 @@ quote.body = `
         <div class="field"><label for="e-city">City or postcode</label><input type="text" id="e-city" name="city" required></div>
       </div>
       <div class="field"><label for="e-msg">Your project</label><textarea id="e-msg" name="message" required placeholder="E.g. 60 m² flat in Paris 11e, old fuse box, we'd like to rewire before moving in."></textarea></div>
-      <div class="field"><label for="e-photo">Photo (fuse box, room, plan) <span class="muted">— optional</span></label><input id="e-photo" name="photo" type="file" accept="image/*,.pdf"></div>
+      <p class="muted">A photo of your fuse box or room? Send it on <a href="${waHref('en')}" rel="noopener" target="_blank">WhatsApp</a>.</p>
       <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details may be used to contact me about my request. See the <a href="/en/legal-notice/#privacy">privacy policy</a>.</span></label>
       <div><button class="btn btn-primary" type="submit">Send my request</button></div>
     </form>
@@ -255,7 +255,7 @@ legal.body = `
   <h1>Legal notice</h1>
   <p>The legally binding version is the <a href="/mentions-legales/" hreflang="fr">French version</a>. Publisher: Beris Elec, Créteil (94000), France. Phone: <a href="${telHref}">${site.phone}</a>. Hosting: GitHub, Inc. (GitHub Pages), San Francisco, USA. The NF C 15-100 guide offered for download is a Legrand document hosted on Legrand's website.</p>
   <h2 id="privacy">Privacy policy</h2>
-  <p>Information sent through the quote form is used only to answer your request and is delivered by e-mail through the FormSubmit service (formsubmit.co). It is never sold or shared and is kept for a maximum of 3 years after the last contact. Under the GDPR you may access, correct or delete your data by calling ${site.phone}. This website uses no advertising cookies or trackers.</p>
+  <p>Information sent through the quote form is used only to answer your request and is delivered by e-mail through the Web3Forms service (web3forms.com). It is never sold or shared and is kept for a maximum of 3 years after the last contact. Under the GDPR you may access, correct or delete your data by calling ${site.phone}. This website uses no advertising cookies or trackers.</p>
 </div></section>`;
 
 export const pagesEn = [home, neuf, reno, urgent, quote, thanks, legal];

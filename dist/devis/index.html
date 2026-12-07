@@ -60,12 +60,12 @@
 <section class="section-tight" style="padding-top:0">
   <div class="container split">
     <div class="card">
-      <form class="form" name="devis" method="POST" action="https://formsubmit.co/amin_abadi00@yahoo.fr" enctype="multipart/form-data">
-        <input type="hidden" name="_subject" value="Nouvelle demande de devis – beriselec.fr">
-        <input type="hidden" name="_next" value="https://beriselec.fr/devis/merci/">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <p class="hp"><label>Ne pas remplir : <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <form class="form" name="devis" method="POST" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="b287de48-c223-4111-88d7-fc5fb90f0aa4">
+        <input type="hidden" name="subject" value="Nouvelle demande de devis – beriselec.fr">
+        <input type="hidden" name="from_name" value="beriselec.fr">
+        <input type="hidden" name="redirect" value="https://beriselec.fr/devis/merci/">
+        <p class="hp"><label>Ne pas remplir : <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
         <fieldset class="field" style="border:0;padding:0;margin:0">
           <legend>Type de travaux</legend>
           <div class="choices" style="margin-top:8px">
@@ -86,7 +86,7 @@
           <div class="field"><label for="f-ville">Ville ou code postal</label><input type="text" id="f-ville" name="ville" autocomplete="address-level2" required></div>
         </div>
         <div class="field"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" placeholder="Ex. : maison de 100 m² en construction, je cherche un électricien pour toute l'installation." required></textarea></div>
-        <div class="field"><label for="f-photo">Photo (tableau, pièce, plan) <span class="muted">— facultatif</span></label><input id="f-photo" name="photo" type="file" accept="image/*,.pdf"></div>
+        <p class="muted">Une photo du tableau ou de la pièce ? Envoyez-la sur <a href="https://wa.me/33766882856?text=Bonjour%20Beris%20Elec%2C%20je%20souhaite%20un%20devis%20pour%20des%20travaux%20%C3%A9lectriques." rel="noopener" target="_blank">WhatsApp</a>.</p>
         <label class="consent"><input type="checkbox" name="consentement" value="oui" required><span>J'accepte que mes informations soient utilisées pour être recontacté au sujet de ma demande. Voir la <a href="/mentions-legales/#confidentialite">politique de confidentialité</a>.</span></label>
         <div><button class="btn btn-primary" type="submit">Envoyer ma demande</button></div>
       </form>
